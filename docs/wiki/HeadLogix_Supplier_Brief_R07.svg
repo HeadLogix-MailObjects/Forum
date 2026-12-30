@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="2210" viewBox="0 0 1600 2210" font-family="Inter,Arial,sans-serif"><title>HeadLogix | Manufacturer brief</title><desc>Common construction for three sizes    /    Proposed tooling targets    /    Dimensions in inches and mm    /    Request a die proof</desc>
+<rect x="0" y="0" width="1600" height="2210" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1600" height="202" rx="0" fill="#102C42" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="14" height="202" rx="0" fill="#13B69F" stroke="none" stroke-width="1"/>
+<text x="54" y="47" text-anchor="start" font-size="21" font-weight="700" fill="#9DEADA">HEADLOGIX    /    mailObjx      •      ENGINEERING</text>
+<text x="1548" y="47" text-anchor="end" font-size="19" font-weight="700" fill="white">30 DEC 2026     /     REV 07     /     05</text>
+<text x="52" y="118" text-anchor="start" font-size="54" font-weight="700" fill="white">Manufacturer brief</text>
+<text x="54" y="166" text-anchor="start" font-size="23" font-weight="400" fill="#D6E6F0">Common construction for three sizes    /    Proposed tooling targets    /    Dimensions in inches and mm    /    Request a die proof</text>
+<defs><pattern id="brand" width="27" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="27" height="5.5" fill="#eef3f5"/><text x="0" y="4" font-size="3.2" fill="#92a7b0">mailObjx.com</text></pattern></defs>
+<text x="54" y="265" text-anchor="start" font-size="31" font-weight="700" fill="#102C42">01    Align the face and the open back</text>
+<text x="55" y="310" text-anchor="start" font-size="22" font-weight="400" fill="#425F70">6 × 9.5 Certified Mail shown. Use the same long-edge opening and mirrored shoulders across all sizes.</text>
+<g transform="translate(65 485) scale(2.88)">
+<rect x="0" y="0" width="239.8" height="152.4" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="0" y="0" width="119.9" height="19.05" rx="0" fill="#70AD47" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="12.7" height="152.4" rx="0" fill="#70AD47" stroke="none" stroke-width="1"/>
+<g transform="skewX(-10)">
+<text x="62.95" y="13" text-anchor="middle" font-size="10.4" font-weight="700" fill="white">CERTIFIED MAIL®</text>
+</g>
+<g transform="translate(6.35 80.2) rotate(-90)">
+<text x="0" y="1.5" text-anchor="middle" font-size="4" font-weight="700" fill="white">←   OFFICIAL USE ONLY   →</text>
+</g>
+<rect x="188.20625" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="186.61875" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="185.03125" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="181.85625000000002" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="178.68125" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="177.09375" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="175.50625000000002" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="18.3" y="38.1" width="203.2" height="95.25" rx="3" fill="url(#brand)" stroke="#006C65" stroke-width="0.65"/>
+</g>
+<g transform="translate(840 485) scale(2.88)">
+<rect x="0" y="0" width="239.8" height="152.4" rx="0" fill="white" stroke="#102C42" stroke-width="0.6"/>
+<path d="M0,0 L8,-12 L93.9,-38.1 L145.9,-38.1 L231.8,-12 L239.8,0 Z" fill="#FFEBCA" stroke="#8B4A06" stroke-width="0.65"/>
+<path d="M0,0 L239.8,0" fill="none" stroke="#102C42" stroke-width="0.6" stroke-dasharray="2 1"/>
+<path d="M10,-10 L94,-35" fill="none" stroke="#8B4A06" stroke-width="3" stroke-dasharray="none"/>
+<path d="M94,-35 L146,-35" fill="none" stroke="#8B4A06" stroke-width="3" stroke-dasharray="none"/>
+<path d="M146,-35 L230,-10" fill="none" stroke="#8B4A06" stroke-width="3" stroke-dasharray="none"/>
+<text x="120" y="-16" text-anchor="middle" font-size="5.4" font-weight="700" fill="#8B4A06">MOISTURE-ACTIVATED GUM</text>
+<path d="M0,152.4 L43,11.5 L69.9,14 L169.9,14 L196.8,11.5 L239.8,152.4 Z" fill="#E9F2FA" stroke="#155B97" stroke-width="0.55"/>
+<path d="M0,0 L19,4 L43,11.5 L69.9,14 L169.9,14 L196.8,11.5 L220.8,4 L239.8,0 Z" fill="#C7DEE8" stroke="#006C65" stroke-width="0.6"/>
+<rect x="18.3" y="38.1" width="203.2" height="95.25" fill="none" stroke="#06837F" stroke-width=".7" stroke-dasharray="3 2"/>
+<text x="120" y="73" text-anchor="middle" font-size="5" font-weight="700" fill="#006C65">WINDOW BEHIND BACK PANEL</text>
+<text x="120" y="100" text-anchor="middle" font-size="6" font-weight="700" fill="#155B97">DIAGONAL SEAMS</text>
+</g>
+<text x="406" y="969" text-anchor="middle" font-size="21" font-weight="700" fill="#102C42">FACE   /   Ink outside • Security pattern inside</text>
+<text x="1185" y="969" text-anchor="middle" font-size="21" font-weight="700" fill="#102C42">BACK   /   Flap open • Dashed window projection</text>
+<path d="M54,1006 L1546,1006" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<text x="54" y="1064" text-anchor="start" font-size="30" font-weight="700" fill="#102C42">02    Match the throat to the inserter fingers</text>
+<rect x="52" y="1102" width="486" height="256" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="70" y="1147" text-anchor="start" font-size="21" font-weight="700" fill="#102C42">Shoulder   /   Relay 2500–4500</text>
+<text x="70" y="1190" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">At 0.748″ / 19 mm from each side, target</text>
+<text x="70" y="1218" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">0.1575″ / 4 mm deep. The guide allows 1.6–6</text>
+<text x="70" y="1246" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">mm. Keep the back panel flush with or below</text>
+<text x="70" y="1274" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">both shoulders.</text>
+<rect x="557" y="1102" width="486" height="256" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="575" y="1147" text-anchor="start" font-size="21" font-weight="700" fill="#102C42">Throat   /   FD 6212</text>
+<text x="575" y="1190" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">At 1.693″ / 43 mm in, target 0.453″ / 11.5 mm</text>
+<text x="575" y="1218" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">deep, within the 10–35 mm range. Blend to</text>
+<text x="575" y="1246" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">0.551″ / 14 mm over the center 3.937″ / 100</text>
+<text x="575" y="1274" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">mm. See sheet 01.</text>
+<rect x="1062" y="1102" width="486" height="256" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="1080" y="1147" text-anchor="start" font-size="21" font-weight="700" fill="#102C42">Flap   /   All sizes</text>
+<text x="1080" y="1190" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">Score at the long edge. Use a 1.5″ / 38.1 mm</text>
+<text x="1080" y="1218" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">flap. Keep gum on the mating paper only.</text>
+<text x="1080" y="1246" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">Avoid peel strips, exposed adhesive, folded</text>
+<text x="1080" y="1274" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">lips and raised seam ends.</text>
+<text x="54" y="1421" text-anchor="start" font-size="30" font-weight="700" fill="#102C42">03    Measure the usable pocket after gluing</text>
+<text x="54" y="1465" text-anchor="start" font-size="21" font-weight="400" fill="#425F70">DS-200i   /   US Letter sets under 3 mm thick   /   Add 16 mm total width and 6 mm depth to the largest folded set.</text>
+<rect x="52" y="1502" width="486" height="150" rx="8" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="71" y="1540" text-anchor="start" font-size="22" font-weight="700" fill="#006C65">#10   /   Thirds</text>
+<text x="71" y="1581" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Minimum internal width × depth</text>
+<text x="71" y="1623" text-anchor="start" font-size="22" font-weight="700" fill="#102C42">9.1299 × 3.9029″   /   231.9 × 99.134</text>
+<rect x="557" y="1502" width="486" height="150" rx="8" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="576" y="1540" text-anchor="start" font-size="22" font-weight="700" fill="#006C65">6 × 9.5   /   Half</text>
+<text x="576" y="1581" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Minimum internal width × depth</text>
+<text x="576" y="1623" text-anchor="start" font-size="22" font-weight="700" fill="#102C42">9.1299 × 5.7362″   /   231.9 × 145.7</text>
+<rect x="1062" y="1502" width="486" height="150" rx="8" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="1081" y="1540" text-anchor="start" font-size="22" font-weight="700" fill="#006C65">9 × 12   /   Flat, rotated</text>
+<text x="1081" y="1581" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Minimum internal width × depth</text>
+<text x="1081" y="1623" text-anchor="start" font-size="22" font-weight="700" fill="#102C42">11.6299 × 8.7362″   /   295.4 × 221.9</text>
+<text x="54" y="1714" text-anchor="start" font-size="30" font-weight="700" fill="#102C42">04    Return a dimensioned proof and finished samples</text>
+<text x="52" y="1769" text-anchor="start" font-size="23" font-weight="700" fill="#006C65">Paper and film</text>
+<text x="52" y="1810" text-anchor="start" font-size="21" font-weight="400" fill="#425F70">Quote 90 g/m² white wove. Declare caliper, stiffness, film gauge and</text>
+<text x="52" y="1838" text-anchor="start" font-size="21" font-weight="400" fill="#425F70">glue width. Bond the full perimeter, including the meter step. Keep the</text>
+<text x="52" y="1866" text-anchor="start" font-size="21" font-weight="400" fill="#425F70">film flat with no loose edges or curl.</text>
+<text x="812" y="1769" text-anchor="start" font-size="23" font-weight="700" fill="#006C65">Registration and clearance</text>
+<text x="812" y="1810" text-anchor="start" font-size="21" font-weight="400" fill="#425F70">Overlay the film, folds, gum and seam paths. Measure the minimum</text>
+<text x="812" y="1838" text-anchor="start" font-size="21" font-weight="400" fill="#425F70">pocket and check all four sheet positions. Verify the DS-700iQ 14 mm</text>
+<text x="812" y="1866" text-anchor="start" font-size="21" font-weight="400" fill="#425F70">carrier reference separately on the rotated 9 × 12.</text>
+<path d="M52,1947 L1548,1947" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<a xlink:href="https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-2500-3500-4500-user-guide-en.pdf#page=151" target="_blank"><title>https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-2500-3500-4500-user-guide-en.pdf#page=151</title>
+<text x="54" y="2000" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">01   Relay 2500–4500   •   pp. 151–152</text>
+<path d="M54,2005 L375.1340625,2005" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://formax.com/wp-content/uploads/2026/07/6212-Operator-Manual.pdf#page=191" target="_blank"><title>https://formax.com/wp-content/uploads/2026/07/6212-Operator-Manual.pdf#page=191</title>
+<text x="814" y="2000" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">09   FD 6212   •   §11.5, pp. 185–186</text>
+<path d="M814,2005 L1110.0915625,2005" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-600i%2Bor%2Bds-200i/standalone%2Bmedia/operations/user%2Bguide/user%2Bguide%2Bds-200i%2B_%2Ben.pdf?sc_AL=9&amp;sc_Lang=de-AT#page=95" target="_blank"><title>https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-600i%2Bor%2Bds-200i/standalone%2Bmedia/operations/user%2Bguide/user%2Bguide%2Bds-200i%2B_%2Ben.pdf?sc_AL=9&amp;sc_Lang=de-AT#page=95</title>
+<text x="54" y="2050" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">15   DS-200i   •   User guide pp. 91–94</text>
+<path d="M54,2055 L377.2603125,2055" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://tenders-s3-storage.eu-central-1.linodeobjects.com/2024/05/22199/attachment/CAM8080_Envelope_Reqirements.pdf" target="_blank"><title>https://tenders-s3-storage.eu-central-1.linodeobjects.com/2024/05/22199/attachment/CAM8080_Envelope_Reqirements.pdf</title>
+<text x="814" y="2050" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">07   DS-700iQ   •   Service guide, Figs. 15.1–3</text>
+<path d="M814,2055 L1197.731875,2055" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="0" y="2144" width="1600" height="66" rx="0" fill="#102C42" stroke="none" stroke-width="1"/>
+<text x="52" y="2185" text-anchor="start" font-size="19" font-weight="700" fill="#9DEADA">HEADLOGIX    /    mailObjx</text>
+<text x="1548" y="2185" text-anchor="end" font-size="18" font-weight="700" fill="white">ENGINEERING PROPOSAL    /    CONFIRM MATERIALS AND MACHINE SETTINGS BEFORE PRODUCTION</text>
+</svg>
