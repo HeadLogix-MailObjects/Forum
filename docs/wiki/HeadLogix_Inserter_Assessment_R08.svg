@@ -1,0 +1,437 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="2690" viewBox="0 0 1600 2690" font-family="Inter,Arial,sans-serif"><title>HeadLogix | Inserter compatibility</title><desc>18 models    /    6 configurations    /    R07 construction    /    Certified and non-certified envelopes share the same dimensions.</desc>
+<rect x="0" y="0" width="1600" height="2690" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1600" height="202" rx="0" fill="#102C42" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="14" height="202" rx="0" fill="#13B69F" stroke="none" stroke-width="1"/>
+<text x="54" y="47" text-anchor="start" font-size="21" font-weight="700" fill="#9DEADA">HEADLOGIX    /    mailObjx      •      ENGINEERING</text>
+<text x="1548" y="47" text-anchor="end" font-size="19" font-weight="700" fill="white">30 DEC 2026     /     REV 08     /     04</text>
+<text x="52" y="118" text-anchor="start" font-size="54" font-weight="700" fill="white">Inserter compatibility</text>
+<text x="54" y="166" text-anchor="start" font-size="23" font-weight="400" fill="#D6E6F0">18 models    /    6 configurations    /    R07 construction    /    Certified and non-certified envelopes share the same dimensions.</text>
+<defs><pattern id="brand" width="27" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="27" height="5.5" fill="#eef3f5"/><text x="0" y="4" font-size="3.2" fill="#92a7b0">mailObjx.com</text></pattern></defs>
+<path transform="translate(75 253)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="105" y="260" text-anchor="start" font-size="22" font-weight="700" fill="#102C42">Compatible by dimensions</text>
+<path transform="translate(578 253)" d="M0 -11 L0 2 M0 10 L0 10.1" stroke="#ED9000" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="608" y="260" text-anchor="start" font-size="22" font-weight="700" fill="#102C42">Specific condition applies</text>
+<path transform="translate(1081 253)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1111" y="260" text-anchor="start" font-size="22" font-weight="700" fill="#102C42">Outside published limits</text>
+<rect x="50" y="298" width="1500" height="127" rx="7" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="67" y="375" text-anchor="start" font-size="20" font-weight="700" fill="#102C42">INSERTER</text>
+<text x="1507" y="375" text-anchor="middle" font-size="17" font-weight="700" fill="#102C42">REF</text>
+<rect x="350" y="298" width="556" height="63" rx="0" fill="#102C42" stroke="none" stroke-width="1"/>
+<text x="629.0" y="339" text-anchor="middle" font-size="26" font-weight="700" fill="white">#10</text>
+<rect x="908" y="298" width="370" height="63" rx="0" fill="#102C42" stroke="none" stroke-width="1"/>
+<text x="1094.0" y="339" text-anchor="middle" font-size="26" font-weight="700" fill="white">6 × 9.5</text>
+<rect x="1280" y="298" width="184" height="63" rx="0" fill="#102C42" stroke="none" stroke-width="1"/>
+<text x="1373.0" y="339" text-anchor="middle" font-size="26" font-weight="700" fill="white">9 × 12</text>
+<rect x="350" y="361" width="184" height="64" rx="0" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="443" y="402" text-anchor="middle" font-size="22" font-weight="700" fill="#006C65">Permit</text>
+<rect x="536" y="361" width="184" height="64" rx="0" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="629" y="402" text-anchor="middle" font-size="22" font-weight="700" fill="#006C65">PC Postage</text>
+<rect x="722" y="361" width="184" height="64" rx="0" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="815" y="402" text-anchor="middle" font-size="22" font-weight="700" fill="#006C65">Meter</text>
+<rect x="908" y="361" width="184" height="64" rx="0" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="1001" y="402" text-anchor="middle" font-size="22" font-weight="700" fill="#006C65">Standard</text>
+<rect x="1094" y="361" width="184" height="64" rx="0" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="1187" y="402" text-anchor="middle" font-size="22" font-weight="700" fill="#006C65">PC Postage</text>
+<rect x="1280" y="361" width="184" height="64" rx="0" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="1373" y="402" text-anchor="middle" font-size="22" font-weight="700" fill="#006C65">Standard</text>
+<rect x="50" y="425" width="1500" height="39" rx="0" fill="#D9E8F0" stroke="none" stroke-width="1"/>
+<text x="66" y="452" text-anchor="start" font-size="21" font-weight="700" fill="#102C42">Pitney Bowes</text>
+<rect x="50" y="464" width="1500" height="46" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="68" y="494" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">Relay 2500</text>
+<text x="1507" y="493" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">1</text>
+<path d="M350,464 L350,510" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,464 L536,510" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,464 L722,510" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,464 L908,510" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,464 L1094,510" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,464 L1280,510" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,464 L1466,510" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 487)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 487)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 487)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 487)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 487)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 487)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="510" width="1500" height="46" rx="0" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="68" y="540" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">Relay 3500</text>
+<text x="1507" y="539" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">1</text>
+<path d="M350,510 L350,556" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,510 L536,556" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,510 L722,556" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,510 L908,556" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,510 L1094,556" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,510 L1280,556" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,510 L1466,556" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 533)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 533)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 533)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 533)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 533)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 533)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="556" width="1500" height="46" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="68" y="586" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">Relay 4500</text>
+<text x="1507" y="585" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">1</text>
+<path d="M350,556 L350,602" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,556 L536,602" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,556 L722,602" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,556 L908,602" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,556 L1094,602" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,556 L1280,602" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,556 L1466,602" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 579)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 579)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 579)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 579)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 579)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 579)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="602" width="1500" height="46" rx="0" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="68" y="632" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">Relay 5000</text>
+<text x="1507" y="631" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">2</text>
+<path d="M350,602 L350,648" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,602 L536,648" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,602 L722,648" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,602 L908,648" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,602 L1094,648" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,602 L1280,648" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,602 L1466,648" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 625)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 625)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 625)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 625)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 625)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 625)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="648" width="1500" height="46" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="68" y="678" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">Relay 6000</text>
+<text x="1507" y="677" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">2</text>
+<path d="M350,648 L350,694" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,648 L536,694" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,648 L722,694" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,648 L908,694" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,648 L1094,694" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,648 L1280,694" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,648 L1466,694" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 671)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 671)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 671)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 671)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 671)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 671)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="694" width="1500" height="46" rx="0" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="68" y="724" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">Relay 7000</text>
+<text x="1507" y="723" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">2</text>
+<path d="M350,694 L350,740" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,694 L536,740" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,694 L722,740" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,694 L908,740" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,694 L1094,740" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,694 L1280,740" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,694 L1466,740" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 717)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 717)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 717)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 717)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 717)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 717)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="740" width="1500" height="46" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="68" y="770" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">Relay 8000</text>
+<text x="1507" y="769" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">2</text>
+<path d="M350,740 L350,786" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,740 L536,786" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,740 L722,786" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,740 L908,786" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,740 L1094,786" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,740 L1280,786" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,740 L1466,786" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 763)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 763)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 763)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 763)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 763)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 763)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="786" width="1500" height="46" rx="0" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="68" y="816" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">Relay 9000</text>
+<text x="1507" y="815" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">3</text>
+<path d="M350,786 L350,832" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,786 L536,832" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,786 L722,832" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,786 L908,832" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,786 L1094,832" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,786 L1280,832" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,786 L1466,832" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 809)" d="M0 -11 L0 2 M0 10 L0 10.1" stroke="#ED9000" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 809)" d="M0 -11 L0 2 M0 10 L0 10.1" stroke="#ED9000" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 809)" d="M0 -11 L0 2 M0 10 L0 10.1" stroke="#ED9000" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 809)" d="M0 -11 L0 2 M0 10 L0 10.1" stroke="#ED9000" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 809)" d="M0 -11 L0 2 M0 10 L0 10.1" stroke="#ED9000" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 809)" d="M0 -11 L0 2 M0 10 L0 10.1" stroke="#ED9000" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="832" width="1500" height="39" rx="0" fill="#D9E8F0" stroke="none" stroke-width="1"/>
+<text x="66" y="859" text-anchor="start" font-size="21" font-weight="700" fill="#102C42">Quadient</text>
+<rect x="50" y="871" width="1500" height="46" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="68" y="901" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">DS-75i</text>
+<text x="1507" y="900" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">4</text>
+<path d="M350,871 L350,917" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,871 L536,917" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,871 L722,917" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,871 L908,917" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,871 L1094,917" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,871 L1280,917" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,871 L1466,917" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 894)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 894)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 894)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 894)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 894)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 894)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="917" width="1500" height="46" rx="0" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="68" y="947" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">DS-95i</text>
+<text x="1507" y="946" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">5, 16</text>
+<path d="M350,917 L350,963" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,917 L536,963" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,917 L722,963" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,917 L908,963" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,917 L1094,963" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,917 L1280,963" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,917 L1466,963" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 940)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 940)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 940)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 940)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 940)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 940)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="963" width="1500" height="46" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="68" y="993" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">DS-200i</text>
+<text x="1507" y="992" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">6, 15</text>
+<path d="M350,963 L350,1009" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,963 L536,1009" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,963 L722,1009" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,963 L908,1009" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,963 L1094,1009" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,963 L1280,1009" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,963 L1466,1009" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 986)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 986)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 986)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 986)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 986)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 986)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="1009" width="1500" height="46" rx="0" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="68" y="1039" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">DS-700iQ</text>
+<text x="1507" y="1038" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">7</text>
+<path d="M350,1009 L350,1055" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,1009 L536,1055" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,1009 L722,1055" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,1009 L908,1055" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,1009 L1094,1055" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,1009 L1280,1055" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,1009 L1466,1055" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 1032)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 1032)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 1032)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 1032)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 1032)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 1032)" d="M0 -11 L0 2 M0 10 L0 10.1" stroke="#ED9000" stroke-width="5.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="1055" width="1500" height="39" rx="0" fill="#D9E8F0" stroke="none" stroke-width="1"/>
+<text x="66" y="1082" text-anchor="start" font-size="21" font-weight="700" fill="#102C42">Formax</text>
+<rect x="50" y="1094" width="1500" height="46" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="68" y="1124" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">FD 6204</text>
+<text x="1507" y="1123" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">8</text>
+<path d="M350,1094 L350,1140" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,1094 L536,1140" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,1094 L722,1140" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,1094 L908,1140" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,1094 L1094,1140" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,1094 L1280,1140" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,1094 L1466,1140" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 1117)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 1117)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 1117)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 1117)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 1117)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 1117)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="1140" width="1500" height="46" rx="0" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="68" y="1170" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">FD 6212 Basic 2</text>
+<text x="1507" y="1169" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">9</text>
+<path d="M350,1140 L350,1186" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,1140 L536,1186" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,1140 L722,1186" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,1140 L908,1186" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,1140 L1094,1186" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,1140 L1280,1186" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,1140 L1466,1186" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 1163)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 1163)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 1163)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 1163)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 1163)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 1163)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="1186" width="1500" height="46" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="68" y="1216" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">FD 6406</text>
+<text x="1507" y="1215" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">10</text>
+<path d="M350,1186 L350,1232" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,1186 L536,1232" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,1186 L722,1232" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,1186 L908,1232" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,1186 L1094,1232" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,1186 L1280,1232" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,1186 L1466,1232" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 1209)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 1209)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 1209)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 1209)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 1209)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 1209)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="1232" width="1500" height="39" rx="0" fill="#D9E8F0" stroke="none" stroke-width="1"/>
+<text x="66" y="1259" text-anchor="start" font-size="21" font-weight="700" fill="#102C42">FP Mailing</text>
+<rect x="50" y="1271" width="1500" height="46" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="68" y="1301" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">FPi 2700</text>
+<text x="1507" y="1300" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">11</text>
+<path d="M350,1271 L350,1317" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,1271 L536,1317" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,1271 L722,1317" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,1271 L908,1317" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,1271 L1094,1317" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,1271 L1280,1317" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,1271 L1466,1317" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 1294)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 1294)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 1294)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 1294)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 1294)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 1294)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="1317" width="1500" height="46" rx="0" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="68" y="1347" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">FPi 4700</text>
+<text x="1507" y="1346" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">12</text>
+<path d="M350,1317 L350,1363" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,1317 L536,1363" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,1317 L722,1363" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,1317 L908,1363" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,1317 L1094,1363" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,1317 L1280,1363" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,1317 L1466,1363" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 1340)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 1340)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 1340)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 1340)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 1340)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 1340)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="1363" width="1500" height="46" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="68" y="1393" text-anchor="start" font-size="21" font-weight="700" fill="#19374B">FPi 5600</text>
+<text x="1507" y="1392" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">13</text>
+<path d="M350,1363 L350,1409" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M536,1363 L536,1409" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M722,1363 L722,1409" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M908,1363 L908,1409" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1094,1363 L1094,1409" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1280,1363 L1280,1409" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path d="M1466,1363 L1466,1409" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<path transform="translate(443 1386)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(629 1386)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(815 1386)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1001 1386)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1187 1386)" d="M-10 0 L-3 7 L11 -8" stroke="#008D43" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path transform="translate(1373 1386)" d="M-8 -8 L8 8 M-8 8 L8 -8" stroke="#E03139" stroke-width="4.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M50,1409 L1550,1409" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<text x="53" y="1445" text-anchor="start" font-size="20" font-weight="700" fill="#006C65">Checks cover published dimensions for the proposed build. They do not certify feeding, window film or postal artwork.</text>
+<rect x="50" y="1478" width="740" height="194" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="71" y="1516" text-anchor="start" font-size="22" font-weight="700" fill="#102C42">Size limits   /   mm in feed orientation</text>
+<text x="71" y="1553" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">9 × 12 feeds at 303.3 × 228.6. Relay 2500–4500 allows 242 × 164. Relay</text>
+<text x="71" y="1578" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">5000–8000 allows 266 width. Other × marks for 9 × 12 reflect the 248 ×</text>
+<text x="71" y="1603" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">162 limit.</text>
+<rect x="810" y="1478" width="740" height="194" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="831" y="1516" text-anchor="start" font-size="22" font-weight="700" fill="#102C42">Relay 9000   /   Film coverage [3]</text>
+<text x="831" y="1553" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">At one-third film coverage or more, the guide calls for testing. Both smaller</text>
+<text x="831" y="1578" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">formats exceed this. For 9 × 12, include film overlap in the calculation.</text>
+<text x="831" y="1603" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">Check roller contact on paper.</text>
+<rect x="50" y="1685" width="740" height="194" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="71" y="1723" text-anchor="start" font-size="22" font-weight="700" fill="#102C42">Quadient   /   DS-95i and DS-200i [5, 6, 15, 16]</text>
+<text x="71" y="1760" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">DS-95i fits the two smaller sizes. DS-200i fits all three with the sheet 05</text>
+<text x="71" y="1785" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">pocket dimensions for sets under 3 mm. Allow 16 mm extra internal width</text>
+<text x="71" y="1810" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">and 6 mm extra depth.</text>
+<rect x="810" y="1685" width="740" height="194" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="831" y="1723" text-anchor="start" font-size="22" font-weight="700" fill="#102C42">Formax   /   FD 6212 Basic 2 [9]</text>
+<text x="831" y="1760" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">At 43 mm in, the 11.5 ±0.5 mm throat fits the 10–35 mm range. The 38.1 mm</text>
+<text x="831" y="1785" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">flap and 90 g/m² paper fit. Formax separately cautions that full windows</text>
+<text x="831" y="1810" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">may feed inconsistently.</text>
+<rect x="50" y="1892" width="740" height="194" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="71" y="1930" text-anchor="start" font-size="22" font-weight="700" fill="#102C42">Quadient   /   DS-700iQ   [7]</text>
+<text x="71" y="1967" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">Window width must be under 40% of the feed width. Both smaller sizes</text>
+<text x="71" y="1992" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">reach 84.7%. The #10 top margin is also under 20 mm. The rotated 9 × 12</text>
+<text x="71" y="2017" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">reaches 35.6% with 20.55 mm at the flap. Confirm feed orientation.</text>
+<rect x="810" y="1892" width="740" height="194" rx="10" fill="#F0EAFF" stroke="none" stroke-width="1"/>
+<text x="831" y="1930" text-anchor="start" font-size="22" font-weight="700" fill="#634796">Windowless alternative   /   DS-700iQ   [14]</text>
+<text x="831" y="1967" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">Add the inline MACH 9DS. Read the document ID before insertion, match</text>
+<text x="831" y="1992" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">one FlexMail record and print the filled envelope before stacking. Configure</text>
+<text x="831" y="2017" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">unmatched ID handling and verify recovery after jams.</text>
+<rect x="50" y="2095" width="1500" height="81" rx="7" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="72" y="2126" text-anchor="start" font-size="21" font-weight="700" fill="#006C65">#10   /   Meter and Permit share the same rating</text>
+<text x="72" y="2158" text-anchor="start" font-size="19" font-weight="400" fill="#19374B">The 2 × 0.75 in step reduces the opening from 23 to 21.5 in². The 8 in span stays the same. Bond the film flat around the step.</text>
+<text x="54" y="2225" text-anchor="start" font-size="29" font-weight="700" fill="#102C42">Technical references</text>
+<text x="435" y="2225" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">Open the SVG directly to follow the source links.</text>
+<a xlink:href="https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-2500-3500-4500-user-guide-en.pdf#page=151" target="_blank"><title>https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-2500-3500-4500-user-guide-en.pdf#page=151</title>
+<text x="54" y="2275" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">01   Relay 2500–4500   •   pp. 151–152</text>
+<path d="M54,2280 L375.1340625,2280" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-5-6-7-8-op-guide.pdf#page=124" target="_blank"><title>https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-5-6-7-8-op-guide.pdf#page=124</title>
+<text x="54" y="2316" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">02   Relay 5000–8000   •   §7, pp. 7-7 to 7-10</text>
+<path d="M54,2321 L435.7828125,2321" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en/relay-9000-operator-guide.pdf#page=150" target="_blank"><title>https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en/relay-9000-operator-guide.pdf#page=150</title>
+<text x="54" y="2357" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">03   Relay 9000   •   §9, pp. 147–153</text>
+<path d="M54,2362 L358.723125,2362" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-75i/standalone%2Bmedia/operations/user%2Bguide/user%2Bguide.pdf?sc_AL=9&amp;sc_Lang=en-CA#page=134" target="_blank"><title>https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-75i/standalone%2Bmedia/operations/user%2Bguide/user%2Bguide.pdf?sc_AL=9&amp;sc_Lang=en-CA#page=134</title>
+<text x="54" y="2398" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">04   DS-75i   •   Envelope and set limits</text>
+<path d="M54,2403 L386.083125,2403" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://trustlineage.com/wp-content/uploads/2020/03/DS-95i.pdf#page=4" target="_blank"><title>https://trustlineage.com/wp-content/uploads/2020/03/DS-95i.pdf#page=4</title>
+<text x="54" y="2439" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">05   DS-95i   •   Product brochure, p. 4</text>
+<path d="M54,2444 L381.6590625,2444" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://irp.cdn-website.com/072c869b/files/uploaded/ds-200i.pdf#page=4" target="_blank"><title>https://irp.cdn-website.com/072c869b/files/uploaded/ds-200i.pdf#page=4</title>
+<text x="54" y="2480" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">06   DS-200i   •   US formats, brochure p. 4</text>
+<path d="M54,2485 L423.09,2485" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://tenders-s3-storage.eu-central-1.linodeobjects.com/2024/05/22199/attachment/CAM8080_Envelope_Reqirements.pdf" target="_blank"><title>https://tenders-s3-storage.eu-central-1.linodeobjects.com/2024/05/22199/attachment/CAM8080_Envelope_Reqirements.pdf</title>
+<text x="54" y="2521" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">07   DS-700iQ   •   Service guide, Figs. 15.1–3</text>
+<path d="M54,2526 L437.731875,2526" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://formax.com/wp-content/uploads/2023/09/6204-Series-Op-Manual.pdf#page=80" target="_blank"><title>https://formax.com/wp-content/uploads/2023/09/6204-Series-Op-Manual.pdf#page=80</title>
+<text x="54" y="2562" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">08   FD 6204   •   Envelope and set limits</text>
+<path d="M54,2567 L401.72625,2567" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://formax.com/wp-content/uploads/2026/07/6212-Operator-Manual.pdf#page=191" target="_blank"><title>https://formax.com/wp-content/uploads/2026/07/6212-Operator-Manual.pdf#page=191</title>
+<text x="805" y="2275" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">09   FD 6212   •   §11.5, pp. 185–186</text>
+<path d="M805,2280 L1101.0915625,2280" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://www.formax.com/sites/formax.com/files/6406%20Series%20Operator%20Manual.pdf#page=138" target="_blank"><title>https://www.formax.com/sites/formax.com/files/6406%20Series%20Operator%20Manual.pdf#page=138</title>
+<text x="805" y="2316" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">10   FD 6406   •   Operator manual p. 133</text>
+<path d="M805,2321 L1150.79125,2321" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://download.fp-usa.com/product_docs/FPi-2700/FPi-2700-english.pdf#page=120" target="_blank"><title>https://download.fp-usa.com/product_docs/FPi-2700/FPi-2700-english.pdf#page=120</title>
+<text x="805" y="2357" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">11   FPi 2700   •   Envelope and set limits</text>
+<path d="M805,2362 L1146.3953125,2362" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://download.fp-usa.com/product_docs/FPi-4700/FPi-4700-User-Guide-EN-Feb-2-2020.pdf#page=134" target="_blank"><title>https://download.fp-usa.com/product_docs/FPi-4700/FPi-4700-User-Guide-EN-Feb-2-2020.pdf#page=134</title>
+<text x="805" y="2398" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">12   FPi 4700   •   Envelope and set limits</text>
+<path d="M805,2403 L1150.808125,2403" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://download.fp-usa.com/product_docs/FPi-5600/FPi-5600-Users-Guide.pdf#page=101" target="_blank"><title>https://download.fp-usa.com/product_docs/FPi-5600/FPi-5600-Users-Guide.pdf#page=101</title>
+<text x="805" y="2439" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">13   FPi 5600   •   Envelope and set limits</text>
+<path d="M805,2444 L1151.6153125,2444" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-700iq/standalone%2Bmedia/mach%2B9ds%2Bcolour%2Bdep/operations/700iq-user-cdep.pdf?sc_AL=9&amp;sc_Lang=ja-JP#page=76" target="_blank"><title>https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-700iq/standalone%2Bmedia/mach%2B9ds%2Bcolour%2Bdep/operations/700iq-user-cdep.pdf?sc_AL=9&amp;sc_Lang=ja-JP#page=76</title>
+<text x="805" y="2480" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">14   MACH 9DS   •   Inline printing and lookup</text>
+<path d="M805,2485 L1191.3587499999999,2485" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-600i%2Bor%2Bds-200i/standalone%2Bmedia/operations/user%2Bguide/user%2Bguide%2Bds-200i%2B_%2Ben.pdf?sc_AL=9&amp;sc_Lang=de-AT#page=95" target="_blank"><title>https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-600i%2Bor%2Bds-200i/standalone%2Bmedia/operations/user%2Bguide/user%2Bguide%2Bds-200i%2B_%2Ben.pdf?sc_AL=9&amp;sc_Lang=de-AT#page=95</title>
+<text x="805" y="2521" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">15   DS-200i   •   User guide pp. 91–94</text>
+<path d="M805,2526 L1128.2603125,2526" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://www.thinkbetterbusiness.com/folder-inserter-support-videos/" target="_blank"><title>https://www.thinkbetterbusiness.com/folder-inserter-support-videos/</title>
+<text x="805" y="2562" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">16   DS-95i   •   Envelope table, dealer guide</text>
+<path d="M805,2567 L1180.8175,2567" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="0" y="2624" width="1600" height="66" rx="0" fill="#102C42" stroke="none" stroke-width="1"/>
+<text x="52" y="2665" text-anchor="start" font-size="19" font-weight="700" fill="#9DEADA">HEADLOGIX    /    mailObjx</text>
+<text x="1548" y="2665" text-anchor="end" font-size="18" font-weight="700" fill="white">DIMENSIONAL ASSESSMENT    /    90 g/m² STOCK    •    38.1 mm FLAP    •    DIAGONAL SEAMS</text>
+</svg>
