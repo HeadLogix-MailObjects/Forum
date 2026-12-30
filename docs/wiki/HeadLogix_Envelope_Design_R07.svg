@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="2280" viewBox="0 0 1600 2280" font-family="Inter,Arial,sans-serif"><title>HeadLogix | Envelope construction</title><desc>Finished dimensions    /    Inches first, then millimeters    /    Front in reading position • Back with flap at top</desc>
+<rect x="0" y="0" width="1600" height="2280" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1600" height="202" rx="0" fill="#102C42" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="14" height="202" rx="0" fill="#13B69F" stroke="none" stroke-width="1"/>
+<text x="54" y="47" text-anchor="start" font-size="21" font-weight="700" fill="#9DEADA">HEADLOGIX    /    mailObjx      •      ENGINEERING</text>
+<text x="1548" y="47" text-anchor="end" font-size="19" font-weight="700" fill="white">30 DEC 2026     /     REV 07     /     01</text>
+<text x="52" y="118" text-anchor="start" font-size="54" font-weight="700" fill="white">Envelope construction</text>
+<text x="54" y="166" text-anchor="start" font-size="23" font-weight="400" fill="#D6E6F0">Finished dimensions    /    Inches first, then millimeters    /    Front in reading position • Back with flap at top</text>
+<defs><pattern id="brand" width="27" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="27" height="5.5" fill="#eef3f5"/><text x="0" y="4" font-size="3.2" fill="#92a7b0">mailObjx.com</text></pattern></defs>
+<text x="52" y="264" text-anchor="start" font-size="19" font-weight="700" fill="#006C65">FINISHED SIZE   /   OPENING</text>
+<text x="680" y="264" text-anchor="start" font-size="19" font-weight="700" fill="#006C65">FRONT</text>
+<text x="1250" y="264" text-anchor="start" font-size="19" font-weight="700" fill="#006C65">BACK</text>
+<path d="M50,291 L1550,291" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<text x="54" y="331" text-anchor="start" font-size="27" font-weight="700" fill="#102C42">#10    ·    Tri-fold</text>
+<text x="55" y="379" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Body</text>
+<text x="157" y="379" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">9.4409 × 4.125″   /   239.8 × 104.775</text>
+<text x="55" y="413" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Window</text>
+<text x="157" y="413" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">8 × 2.875″   /   203.2 × 73.025</text>
+<text x="55" y="447" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Left</text>
+<text x="157" y="447" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">0.7205″  /  18.3</text>
+<text x="55" y="481" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Right</text>
+<text x="157" y="481" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">0.7205″  /  18.3</text>
+<text x="55" y="515" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Top</text>
+<text x="157" y="515" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">0.75″  /  19.05</text>
+<text x="55" y="549" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Bottom</text>
+<text x="157" y="549" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">0.5″  /  12.7</text>
+<g transform="translate(527.5 348.4145642201835) scale(1.9391159299416179)">
+<rect x="0" y="0" width="239.8" height="104.775" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="18.3" y="19.05" width="203.2" height="73.025" rx="3" fill="#D9F4EF" stroke="#006C65" stroke-width="0.65"/>
+<text x="119.89999999999999" y="57.5625" text-anchor="middle" font-size="7" font-weight="700" fill="#006C65">WINDOW</text>
+</g>
+<g transform="translate(1062.5 346.22993119266056) scale(1.9808173477898248)">
+<rect x="0" y="0" width="239.8" height="104.775" rx="1" fill="white" stroke="#425F70" stroke-width="0.7"/>
+<path d="M0,104.775 L43,11.5 L69.9,14 L169.9,14 L196.8,11.5 L239.8,104.775 Z" fill="#DFEDF9" stroke="#155B97" stroke-width="0.6"/>
+<path d="M0,0 L19,4 L43,11.5 L69.9,14 L169.9,14 L196.8,11.5 L220.8,4 L239.8,0 Z" fill="#ACC1D0" stroke="#425F70" stroke-width="0.4"/>
+<path d="M0,0 L239.8,0 L231.8,12 L145.9,38.1 L93.9,38.1 L8,12 Z" fill="#FFEBCA" stroke="#8B4A06" stroke-width="0.6"/>
+<text x="119.9" y="23" text-anchor="middle" font-size="5" font-weight="700" fill="#8B4A06">GUM</text>
+<text x="119.9" y="81.7245" text-anchor="middle" font-size="5" font-weight="700" fill="#155B97">DIAGONAL SEAMS</text>
+</g>
+<path d="M50,621 L1550,621" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<text x="54" y="661" text-anchor="start" font-size="27" font-weight="700" fill="#102C42">6 × 9.5    ·    Half-fold</text>
+<text x="55" y="709" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Body</text>
+<text x="157" y="709" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">9.4409 × 6″   /   239.8 × 152.4</text>
+<text x="55" y="743" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Window</text>
+<text x="157" y="743" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">8 × 3.75″   /   203.2 × 95.25</text>
+<text x="55" y="777" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Left</text>
+<text x="157" y="777" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">0.7205″  /  18.3</text>
+<text x="55" y="811" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Right</text>
+<text x="157" y="811" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">0.7205″  /  18.3</text>
+<text x="55" y="845" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Top</text>
+<text x="157" y="845" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">1.5″  /  38.1</text>
+<text x="55" y="879" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Bottom</text>
+<text x="157" y="879" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">0.75″  /  19.05</text>
+<g transform="translate(527.5 664.7393661384488) scale(1.9391159299416179)">
+<rect x="0" y="0" width="239.8" height="152.4" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="18.3" y="38.1" width="203.2" height="95.25" rx="3" fill="#D9F4EF" stroke="#006C65" stroke-width="0.65"/>
+<text x="119.89999999999999" y="87.725" text-anchor="middle" font-size="7" font-weight="700" fill="#006C65">WINDOW</text>
+</g>
+<g transform="translate(1062.5 661.5617180984153) scale(1.9808173477898248)">
+<rect x="0" y="0" width="239.8" height="152.4" rx="1" fill="white" stroke="#425F70" stroke-width="0.7"/>
+<path d="M0,152.4 L43,11.5 L69.9,14 L169.9,14 L196.8,11.5 L239.8,152.4 Z" fill="#DFEDF9" stroke="#155B97" stroke-width="0.6"/>
+<path d="M0,0 L19,4 L43,11.5 L69.9,14 L169.9,14 L196.8,11.5 L220.8,4 L239.8,0 Z" fill="#ACC1D0" stroke="#425F70" stroke-width="0.4"/>
+<path d="M0,0 L239.8,0 L231.8,12 L145.9,38.1 L93.9,38.1 L8,12 Z" fill="#FFEBCA" stroke="#8B4A06" stroke-width="0.6"/>
+<text x="119.9" y="23" text-anchor="middle" font-size="5" font-weight="700" fill="#8B4A06">GUM</text>
+<text x="119.9" y="118.87200000000001" text-anchor="middle" font-size="5" font-weight="700" fill="#155B97">DIAGONAL SEAMS</text>
+</g>
+<path d="M50,1016 L1550,1016" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<text x="54" y="1056" text-anchor="start" font-size="27" font-weight="700" fill="#102C42">9 × 12    ·    Unfolded</text>
+<text x="55" y="1104" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Body</text>
+<text x="157" y="1104" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">9 × 11.9409″   /   228.6 × 303.3</text>
+<text x="55" y="1138" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Window</text>
+<text x="157" y="1138" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">7.5 × 4.25″   /   190.5 × 107.95</text>
+<text x="55" y="1172" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Left</text>
+<text x="157" y="1172" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">0.8091″  /  20.55</text>
+<text x="55" y="1206" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Right</text>
+<text x="157" y="1206" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">0.6909″  /  17.55</text>
+<text x="55" y="1240" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Top</text>
+<text x="157" y="1240" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">1.5″  /  38.1</text>
+<text x="55" y="1274" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Bottom</text>
+<text x="157" y="1274" text-anchor="start" font-size="19" font-weight="700" fill="#19374B">6.1909″  /  157.25</text>
+<g transform="translate(612.6498516320474 1038.5) scale(1.2891526541378173)">
+<rect x="0" y="0" width="228.6" height="303.3" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="20.55" y="38.1" width="190.5" height="107.95" rx="3" fill="#D9F4EF" stroke="#006C65" stroke-width="0.65"/>
+<text x="115.8" y="94.075" text-anchor="middle" font-size="7" font-weight="700" fill="#006C65">WINDOW</text>
+</g>
+<g transform="translate(1062.5 1054.994065281899) scale(1.5661061655126935)">
+<rect x="0" y="0" width="303.3" height="228.6" rx="1" fill="white" stroke="#425F70" stroke-width="0.7"/>
+<path d="M0,228.6 L43,11.5 L101.65,14 L201.65,14 L260.3,11.5 L303.3,228.6 Z" fill="#DFEDF9" stroke="#155B97" stroke-width="0.6"/>
+<path d="M0,0 L19,4 L43,11.5 L101.65,14 L201.65,14 L260.3,11.5 L284.3,4 L303.3,0 Z" fill="#ACC1D0" stroke="#425F70" stroke-width="0.4"/>
+<path d="M0,0 L303.3,0 L295.3,12 L177.65,38.1 L125.65,38.1 L8,12 Z" fill="#FFEBCA" stroke="#8B4A06" stroke-width="0.6"/>
+<text x="151.65" y="23" text-anchor="middle" font-size="5" font-weight="700" fill="#8B4A06">GUM</text>
+<text x="151.65" y="178.308" text-anchor="middle" font-size="5" font-weight="700" fill="#155B97">DIAGONAL SEAMS</text>
+</g>
+<text x="54" y="1329" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">Left edge is the flap. Shift the opening 0.0591″ /</text>
+<text x="54" y="1356" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">1.50 mm right from the original portrait layout.</text>
+<text x="54" y="1383" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">Keep its size.</text>
+<text x="1300" y="1447" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">12″ edge feeds first  •  35.6% window width</text>
+<path d="M50,1476 L1550,1476" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<rect x="54" y="1504" width="45" height="34" rx="6" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="76" y="1528" text-anchor="middle" font-size="17" font-weight="700" fill="white">A</text>
+<text x="114" y="1530" text-anchor="start" font-size="25" font-weight="700" fill="#102C42">Throat profile   /   mirror at both ends</text>
+<rect x="52" y="1563" width="723" height="296" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<g transform="translate(85 1645) scale(4.2)">
+<path d="M0,0 L151,0" fill="none" stroke="#425F70" stroke-width="0.55" stroke-dasharray="2 1"/>
+<path d="M0,0 L0,40" fill="none" stroke="#102C42" stroke-width="0.6" stroke-dasharray="none"/>
+<path d="M0,0 L19,4" fill="none" stroke="#006C65" stroke-width="1" stroke-dasharray="none"/>
+<path d="M19,4 L43,11.5" fill="none" stroke="#006C65" stroke-width="1" stroke-dasharray="none"/>
+<path d="M43,11.5 L69.9,14" fill="none" stroke="#006C65" stroke-width="1" stroke-dasharray="none"/>
+<path d="M69.9,14 L150,14" fill="none" stroke="#006C65" stroke-width="1" stroke-dasharray="none"/>
+<path d="M19,-3 L19,15" fill="none" stroke="#425F70" stroke-width="0.4" stroke-dasharray="1 1"/>
+<rect x="18" y="3" width="2" height="2" rx="1" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="19" y="21" text-anchor="middle" font-size="5" font-weight="700" fill="#006C65">A</text>
+<path d="M43,-3 L43,22.5" fill="none" stroke="#425F70" stroke-width="0.4" stroke-dasharray="1 1"/>
+<rect x="42" y="10.5" width="2" height="2" rx="1" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="43" y="28.5" text-anchor="middle" font-size="5" font-weight="700" fill="#006C65">B</text>
+<path d="M105,-3 L105,25" fill="none" stroke="#425F70" stroke-width="0.4" stroke-dasharray="1 1"/>
+<rect x="104" y="13" width="2" height="2" rx="1" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="105" y="31" text-anchor="middle" font-size="5" font-weight="700" fill="#006C65">C</text>
+</g>
+<text x="82" y="1610" text-anchor="start" font-size="17" font-weight="700" fill="#425F70">FLAP CREASE</text>
+<text x="83" y="1833" text-anchor="start" font-size="18" font-weight="700" fill="#19374B">14 mm center depth across a 3.937″ / 100 mm flat span</text>
+<text x="815" y="1606" text-anchor="start" font-size="21" font-weight="700" fill="#006C65"></text>
+<text x="882" y="1606" text-anchor="start" font-size="21" font-weight="700" fill="#006C65">From side</text>
+<text x="1215" y="1606" text-anchor="start" font-size="21" font-weight="700" fill="#006C65">Depth from crease</text>
+<path d="M813,1627 L1549,1627" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<text x="815" y="1666" text-anchor="start" font-size="21" font-weight="700" fill="#006C65">A</text>
+<text x="882" y="1666" text-anchor="start" font-size="21" font-weight="400" fill="#19374B">0.748″  /  19</text>
+<text x="1215" y="1666" text-anchor="start" font-size="21" font-weight="400" fill="#19374B">0.1575″  /  4</text>
+<path d="M813,1687 L1549,1687" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<text x="815" y="1726" text-anchor="start" font-size="21" font-weight="700" fill="#006C65">B</text>
+<text x="882" y="1726" text-anchor="start" font-size="21" font-weight="400" fill="#19374B">1.6929″  /  43</text>
+<text x="1215" y="1726" text-anchor="start" font-size="21" font-weight="400" fill="#19374B">0.4528″  /  11.5</text>
+<path d="M813,1747 L1549,1747" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<text x="815" y="1786" text-anchor="start" font-size="21" font-weight="700" fill="#006C65">C</text>
+<text x="882" y="1786" text-anchor="start" font-size="21" font-weight="400" fill="#19374B">Center</text>
+<text x="1215" y="1786" text-anchor="start" font-size="21" font-weight="400" fill="#19374B">0.5512″  /  14</text>
+<path d="M813,1807 L1549,1807" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<text x="815" y="1842" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Point B   ±0.0197″ / 0.50 mm   •   FD 6212 §11.5</text>
+<rect x="52" y="1908" width="486" height="229" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="72" y="1951" text-anchor="start" font-size="24" font-weight="700" fill="#102C42">Flap</text>
+<text x="72" y="1991" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">Pre-score the long edge. Use water-activated</text>
+<text x="72" y="2018" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">gum, a 1.5″ / 38.1 mm flap and a 2.0472″ / 52</text>
+<text x="72" y="2045" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">mm flat tip.</text>
+<rect x="557" y="1908" width="486" height="229" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="577" y="1951" text-anchor="start" font-size="24" font-weight="700" fill="#102C42">Stock and film</text>
+<text x="577" y="1991" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">90 g/m² white wove. Flat, low-static film.</text>
+<text x="577" y="2018" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">Bond all sides within 0.0591″ / 1.5 mm of film</text>
+<text x="577" y="2045" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">and cut edges. No loose corners.</text>
+<rect x="1062" y="1908" width="486" height="229" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="1082" y="1951" text-anchor="start" font-size="24" font-weight="700" fill="#102C42">Finished tolerances</text>
+<text x="1082" y="1991" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">Flap-edge length ±0.0197″ / 0.50 mm.</text>
+<text x="1082" y="2018" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">Window placement ±0.0138″ / 0.35 mm. Keep</text>
+<text x="1082" y="2045" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">all openings at their listed size.</text>
+<text x="55" y="2182" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">Use millimeters for tooling. Dimensions refer to the closed body. Back folds and film are schematic.</text>
+<rect x="0" y="2214" width="1600" height="66" rx="0" fill="#102C42" stroke="none" stroke-width="1"/>
+<text x="52" y="2255" text-anchor="start" font-size="19" font-weight="700" fill="#9DEADA">HEADLOGIX    /    mailObjx</text>
+<text x="1548" y="2255" text-anchor="end" font-size="18" font-weight="700" fill="white">SUPPLIER SPECIFICATION    /    CONFIRM DIE PROOF BEFORE CUTTING</text>
+</svg>
