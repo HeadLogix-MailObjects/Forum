@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="2180" viewBox="0 0 1600 2180" font-family="Inter,Arial,sans-serif"><title>HeadLogix | Cover sheet and print placement</title><desc>US Letter   /   8.5 × 11 in     •     Print at 100% with scaling off. Measure X from the left and Y from the top of the sheet.</desc>
+<rect x="0" y="0" width="1600" height="2180" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1600" height="202" rx="0" fill="#102C42" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="14" height="202" rx="0" fill="#13B69F" stroke="none" stroke-width="1"/>
+<text x="54" y="47" text-anchor="start" font-size="21" font-weight="700" fill="#9DEADA">HEADLOGIX    /    mailObjx      •      ENGINEERING</text>
+<text x="1548" y="47" text-anchor="end" font-size="19" font-weight="700" fill="white">30 DEC 2026     /     REV 09     /     03</text>
+<text x="52" y="118" text-anchor="start" font-size="54" font-weight="700" fill="white">Cover sheet and print placement</text>
+<text x="54" y="166" text-anchor="start" font-size="23" font-weight="400" fill="#D6E6F0">US Letter   /   8.5 × 11 in     •     Print at 100% with scaling off. Measure X from the left and Y from the top of the sheet.</text>
+<defs><pattern id="brand" width="27" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="27" height="5.5" fill="#eef3f5"/><text x="0" y="4" font-size="3.2" fill="#92a7b0">mailObjx.com</text></pattern></defs>
+<rect x="52" y="241" width="45" height="34" rx="6" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="74" y="265" text-anchor="middle" font-size="17" font-weight="700" fill="white">01</text>
+<text x="112" y="267" text-anchor="start" font-size="25" font-weight="700" fill="#102C42">Print inside the shaded area</text>
+<text x="294" y="345" text-anchor="middle" font-size="25" font-weight="700" fill="#102C42">#10   /   Tri-fold</text>
+<rect x="124" y="388" width="340" height="440" rx="2" fill="white" stroke="#102C42" stroke-width="2"/>
+<path d="M124,534.6666666666666 L464,534.6666666666666" fill="none" stroke="#425F70" stroke-width="1.7" stroke-dasharray="8 6"/>
+<path d="M124,681.3333333333333 L464,681.3333333333333" fill="none" stroke="#425F70" stroke-width="1.7" stroke-dasharray="8 6"/>
+<rect x="164" y="426.0" width="260" height="82.8" rx="2" fill="#D9F4EF" stroke="#006C65" stroke-width="2"/>
+<text x="294" y="474.4" text-anchor="middle" font-size="21" font-weight="700" fill="#006C65">6.50 × 2.07″</text>
+<text x="294" y="787" text-anchor="middle" font-size="19" font-weight="700" fill="#425F70">Folds at 3⅔″ and 7⅓″</text>
+<text x="294" y="876" text-anchor="middle" font-size="20" font-weight="700" fill="#102C42">X 1.00″    Y 0.95″    •    W 6.50″    H 2.07″</text>
+<text x="294" y="913" text-anchor="middle" font-size="18" font-weight="700" fill="#425F70">X 25.4    Y 24.13    •    W 165.1    H 52.58 mm</text>
+<text x="799" y="345" text-anchor="middle" font-size="25" font-weight="700" fill="#102C42">6 × 9.5   /   Half-fold</text>
+<rect x="629" y="388" width="340" height="440" rx="2" fill="white" stroke="#102C42" stroke-width="2"/>
+<path d="M629,608.0 L969,608.0" fill="none" stroke="#425F70" stroke-width="1.7" stroke-dasharray="8 6"/>
+<rect x="669" y="454.0" width="260" height="118.0" rx="2" fill="#D9F4EF" stroke="#006C65" stroke-width="2"/>
+<text x="799" y="520.0" text-anchor="middle" font-size="21" font-weight="700" fill="#006C65">6.50 × 2.95″</text>
+<text x="799" y="787" text-anchor="middle" font-size="19" font-weight="700" fill="#425F70">Fold at 5½″</text>
+<text x="799" y="876" text-anchor="middle" font-size="20" font-weight="700" fill="#102C42">X 1.00″    Y 1.65″    •    W 6.50″    H 2.95″</text>
+<text x="799" y="913" text-anchor="middle" font-size="18" font-weight="700" fill="#425F70">X 25.4    Y 41.91    •    W 165.1    H 74.93 mm</text>
+<text x="1304" y="345" text-anchor="middle" font-size="25" font-weight="700" fill="#102C42">9 × 12   /   Unfolded</text>
+<rect x="1134" y="388" width="340" height="440" rx="2" fill="white" stroke="#102C42" stroke-width="2"/>
+<rect x="1174" y="454.0" width="260" height="120" rx="2" fill="#D9F4EF" stroke="#006C65" stroke-width="2"/>
+<text x="1304" y="521.0" text-anchor="middle" font-size="21" font-weight="700" fill="#006C65">6.50 × 3.00″</text>
+<text x="1304" y="787" text-anchor="middle" font-size="19" font-weight="700" fill="#425F70">No fold</text>
+<text x="1304" y="876" text-anchor="middle" font-size="20" font-weight="700" fill="#102C42">X 1.00″    Y 1.65″    •    W 6.50″    H 3.00″</text>
+<text x="1304" y="913" text-anchor="middle" font-size="18" font-weight="700" fill="#425F70">X 25.4    Y 41.91    •    W 165.1    H 76.20 mm</text>
+<rect x="52" y="953" width="1496" height="82" rx="7" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="72" y="986" text-anchor="start" font-size="21" font-weight="700" fill="#006C65">Keep the top panel facing the window. The print areas allow for sheet movement with the illustrated folds.</text>
+<text x="72" y="1017" text-anchor="start" font-size="20" font-weight="400" fill="#19374B">Check the finished piece at all four extremes of movement. Keep each address, barcode and its required clear space visible.</text>
+<rect x="52" y="1078" width="45" height="34" rx="6" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="74" y="1102" text-anchor="middle" font-size="17" font-weight="700" fill="white">02</text>
+<text x="112" y="1104" text-anchor="start" font-size="25" font-weight="700" fill="#102C42">Arrange the label for your window</text>
+<text x="52" y="1164" text-anchor="start" font-size="21" font-weight="700" fill="#102C42">#10   /   Permit or PC Postage</text>
+<rect x="52" y="1200" width="481" height="153" rx="4" fill="white" stroke="#006C65" stroke-width="2"/>
+<rect x="61.620000000000005" y="1206.12" width="144.29999999999998" height="36.72" rx="4" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="133.76999999999998" y="1230.48" text-anchor="middle" font-size="17" font-weight="700" fill="#425F70">Return address</text>
+<rect x="415.15500000000003" y="1206.12" width="108.22500000000001" height="36.72" rx="4" fill="#FFEBCA" stroke="none" stroke-width="1"/>
+<text x="469.26750000000004" y="1230.48" text-anchor="middle" font-size="17" font-weight="700" fill="#8B4A06">Postage</text>
+<rect x="213.13500000000002" y="1206.12" width="192.4" height="76.5" rx="4" fill="#E8F4DC" stroke="none" stroke-width="1"/>
+<text x="309.33500000000004" y="1250.37" text-anchor="middle" font-size="17" font-weight="700" fill="#009A44">Certified  /  IMpb</text>
+<rect x="61.620000000000005" y="1290.27" width="211.64000000000001" height="53.55" rx="4" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="167.44" y="1323.045" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Recipient</text>
+<rect x="278.07" y="1294.86" width="245.31" height="48.96" rx="4" fill="#E1EFFB" stroke="none" stroke-width="1"/>
+<text x="400.72499999999997" y="1325.34" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">IMb</text>
+<text x="557" y="1164" text-anchor="start" font-size="21" font-weight="700" fill="#102C42">#10   /   Meter</text>
+<rect x="557" y="1200" width="481" height="153" rx="2" fill="white" stroke="#006C65" stroke-width="2"/>
+<rect x="897" y="1200" width="141" height="52" rx="0" fill="#FFEBCA" stroke="none" stroke-width="1"/>
+<text x="967" y="1232" text-anchor="middle" font-size="16" font-weight="700" fill="#8B4A06">KEEP CLEAR</text>
+<rect x="565" y="1208" width="136" height="49" rx="0" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="633.0" y="1238.5" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Return</text>
+<rect x="708" y="1208" width="181" height="49" rx="0" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="798.5" y="1238.5" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Certified / IMpb</text>
+<rect x="565" y="1266" width="206" height="78" rx="0" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="668.0" y="1311.0" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Recipient</text>
+<rect x="779" y="1266" width="250" height="78" rx="0" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="904.0" y="1311.0" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">IMb</text>
+<text x="557" y="1390" text-anchor="start" font-size="19" font-weight="700" fill="#8B4A06">For Y &lt; 1.65″, keep X ≤ 5.60″.</text>
+<text x="1062" y="1164" text-anchor="start" font-size="21" font-weight="700" fill="#102C42">Booklets   /   6 × 9.5 and 9 × 12</text>
+<rect x="1062" y="1200" width="481" height="218" rx="4" fill="white" stroke="#006C65" stroke-width="2"/>
+<rect x="1071.62" y="1208.72" width="144.29999999999998" height="52.32" rx="4" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="1143.77" y="1240.88" text-anchor="middle" font-size="17" font-weight="700" fill="#425F70">Return address</text>
+<rect x="1425.155" y="1208.72" width="108.22500000000001" height="52.32" rx="4" fill="#FFEBCA" stroke="none" stroke-width="1"/>
+<text x="1479.2675" y="1240.88" text-anchor="middle" font-size="17" font-weight="700" fill="#8B4A06">Postage</text>
+<rect x="1326.55" y="1269.76" width="206.82999999999998" height="82.84" rx="4" fill="#E8F4DC" stroke="none" stroke-width="1"/>
+<text x="1429.9650000000001" y="1317.18" text-anchor="middle" font-size="17" font-weight="700" fill="#009A44">Certified  /  IMpb</text>
+<rect x="1071.62" y="1291.56" width="235.69" height="69.76" rx="4" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<text x="1189.465" y="1332.44" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Recipient</text>
+<rect x="1071.62" y="1370.04" width="336.7" height="37.06" rx="4" fill="#E1EFFB" stroke="none" stroke-width="1"/>
+<text x="1239.97" y="1394.57" text-anchor="middle" font-size="17" font-weight="700" fill="#155B97">IMb</text>
+<text x="52" y="1476" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">Use the matching mailObjx label at actual size. Omit the tracking block when it does not apply. Print postage only once. The blocks show placement, not</text>
+<text x="52" y="1504" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">barcode sizes. If a label overlaps an edge, change the layout without shrinking the barcode.</text>
+<rect x="52" y="1594" width="45" height="34" rx="6" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="74" y="1618" text-anchor="middle" font-size="17" font-weight="700" fill="white">03</text>
+<text x="112" y="1620" text-anchor="start" font-size="25" font-weight="700" fill="#102C42">Print directly on a windowless envelope</text>
+<text x="54" y="1667" text-anchor="start" font-size="20" font-weight="400" fill="#19374B">DS-700iQ with optional MACH 9DS   •   Measure from the envelope’s upper left in reading position. Violet indicates the proposed field.</text>
+<g transform="translate(91.5 1700) scale(1.6972477064220182)">
+<rect x="0" y="0" width="239.8" height="104.775" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="18.3" y="19.05" width="203.2" height="73.025" rx="2" fill="#F0EAFF" stroke="#634796" stroke-width="0.7"/>
+<text x="119.89999999999999" y="57.5625" text-anchor="middle" font-size="7" font-weight="700" fill="#634796">PRINT AREA</text>
+</g>
+<text x="295" y="2019" text-anchor="middle" font-size="19" font-weight="700" fill="#102C42">#10    /    8 × 2.875″   /   203.2 × 73.025</text>
+<text x="295" y="2059" text-anchor="middle" font-size="18" font-weight="700" fill="#634796">X  0.7205″  /  18.3 mm     Y  0.75″  /  19.05 mm</text>
+<g transform="translate(596.5 1700) scale(1.6972477064220182)">
+<rect x="0" y="0" width="239.8" height="152.4" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="18.3" y="38.1" width="203.2" height="95.25" rx="2" fill="#F0EAFF" stroke="#634796" stroke-width="0.7"/>
+<text x="119.89999999999999" y="87.725" text-anchor="middle" font-size="7" font-weight="700" fill="#634796">PRINT AREA</text>
+</g>
+<text x="800" y="2019" text-anchor="middle" font-size="19" font-weight="700" fill="#102C42">6 × 9.5    /    8 × 3.75″   /   203.2 × 95.25</text>
+<text x="800" y="2059" text-anchor="middle" font-size="18" font-weight="700" fill="#634796">X  0.7205″  /  18.3 mm     Y  1.5″  /  38.1 mm</text>
+<g transform="translate(1204.0029673590504 1700) scale(0.8836135839103197)">
+<rect x="0" y="0" width="228.6" height="303.3" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="20.55" y="38.1" width="190.5" height="107.95" rx="2" fill="#F0EAFF" stroke="#634796" stroke-width="0.7"/>
+<text x="115.8" y="94.075" text-anchor="middle" font-size="7" font-weight="700" fill="#634796">PRINT AREA</text>
+</g>
+<text x="1305" y="2019" text-anchor="middle" font-size="19" font-weight="700" fill="#102C42">9 × 12    /    7.5 × 4.25″   /   190.5 × 107.95</text>
+<text x="1305" y="2059" text-anchor="middle" font-size="18" font-weight="700" fill="#634796">X  0.8091″  /  20.55 mm     Y  1.5″  /  38.1 mm</text>
+<rect x="0" y="2114" width="1600" height="66" rx="0" fill="#102C42" stroke="none" stroke-width="1"/>
+<text x="52" y="2155" text-anchor="start" font-size="19" font-weight="700" fill="#9DEADA">HEADLOGIX    /    mailObjx</text>
+<text x="1548" y="2155" text-anchor="end" font-size="18" font-weight="700" fill="white">PLACEMENT GUIDE    /    VERIFY THE FINAL PRINT WITH YOUR POSTAGE PROVIDER</text>
+</svg>

@@ -1,0 +1,393 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="3280" viewBox="0 0 1600 3280" font-family="Inter,Arial,sans-serif"><title>HeadLogix | Envelope artwork and construction</title><desc>12 fronts   /   3 shared backs     •     Finished dimensions in inches, then millimeters     •     Millimeters govern the die proof</desc>
+<rect x="0" y="0" width="1600" height="3280" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1600" height="202" rx="0" fill="#102C42" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="14" height="202" rx="0" fill="#13B69F" stroke="none" stroke-width="1"/>
+<text x="54" y="47" text-anchor="start" font-size="21" font-weight="700" fill="#9DEADA">HEADLOGIX    /    mailObjx      •      ENGINEERING</text>
+<text x="1548" y="47" text-anchor="end" font-size="19" font-weight="700" fill="white">30 DEC 2026     /     REV 09     /     01</text>
+<text x="52" y="118" text-anchor="start" font-size="54" font-weight="700" fill="white">Envelope artwork and construction</text>
+<text x="54" y="166" text-anchor="start" font-size="23" font-weight="400" fill="#D6E6F0">12 fronts   /   3 shared backs     •     Finished dimensions in inches, then millimeters     •     Millimeters govern the die proof</text>
+<defs><pattern id="brand" width="27" height="5.5" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="27" height="5.5" fill="#eef3f5"/><text x="0" y="4" font-size="3.2" fill="#92a7b0">mailObjx.com</text></pattern></defs>
+<rect x="50" y="236" width="490" height="85" rx="9" fill="#102C42" stroke="none" stroke-width="1"/>
+<text x="68" y="288" text-anchor="start" font-size="32" font-weight="700" fill="white">#10</text>
+<text x="520" y="285" text-anchor="end" font-size="18" font-weight="700" fill="#9DEADA">TRI-FOLD</text>
+<rect x="50" y="332" width="490" height="338" rx="9" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="66" y="365" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Body</text>
+<text x="523" y="365" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">9.4409 × 4.125″   /   239.8 × 104.775</text>
+<text x="66" y="405" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Window</text>
+<text x="523" y="405" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">8 × 2.875″   /   203.2 × 73.025</text>
+<text x="66" y="445" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Left</text>
+<text x="523" y="445" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">0.7205″  /  18.3</text>
+<text x="66" y="485" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Right</text>
+<text x="523" y="485" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">0.7205″  /  18.3</text>
+<text x="66" y="525" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Top</text>
+<text x="523" y="525" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">0.75″  /  19.05</text>
+<text x="66" y="565" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Bottom</text>
+<text x="523" y="565" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">0.5″  /  12.7</text>
+<text x="66" y="605" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Band</text>
+<text x="523" y="605" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">4.7205 × 0.75″   /   119.9 × 19.05</text>
+<text x="66" y="645" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Pocket ≥</text>
+<text x="523" y="645" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">9.1299 × 3.9029″   /   231.9 × 99.134</text>
+<text x="172" y="717" text-anchor="middle" font-size="18" font-weight="700" fill="#006C65">NON-CERTIFIED</text>
+<text x="418" y="717" text-anchor="middle" font-size="18" font-weight="700" fill="#006C65">CERTIFIED MAIL</text>
+<rect x="50" y="744" width="490" height="35" rx="6" fill="#E2EDF3" stroke="none" stroke-width="1"/>
+<text x="294" y="768" text-anchor="middle" font-size="18" font-weight="700" fill="#102C42">Permit</text>
+<g transform="translate(57 791) scale(0.9549624687239365)">
+<rect x="0" y="0" width="239.8" height="104.775" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="18.3" y="19.05" width="203.2" height="73.025" rx="3" fill="url(#brand)" stroke="#006C65" stroke-width="0.65"/>
+</g>
+<g transform="translate(303 791) scale(0.9549624687239365)">
+<rect x="0" y="0" width="239.8" height="104.775" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="0" y="0" width="119.9" height="19.05" rx="0" fill="#009A44" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="12.7" height="104.775" rx="0" fill="#009A44" stroke="none" stroke-width="1"/>
+<g transform="skewX(-10)">
+<text x="62.95" y="13" text-anchor="middle" font-size="10.4" font-weight="700" fill="white">CERTIFIED MAIL®</text>
+</g>
+<g transform="translate(6.35 56.3875) rotate(-90)">
+<text x="0" y="1.5" text-anchor="middle" font-size="4" font-weight="700" fill="white">←   OFFICIAL USE ONLY   →</text>
+</g>
+<rect x="18.3" y="19.05" width="203.2" height="73.025" rx="3" fill="url(#brand)" stroke="#006C65" stroke-width="0.65"/>
+</g>
+<rect x="50" y="908" width="490" height="35" rx="6" fill="#E2EDF3" stroke="none" stroke-width="1"/>
+<text x="294" y="932" text-anchor="middle" font-size="18" font-weight="700" fill="#102C42">Meter</text>
+<g transform="translate(57 955) scale(0.9549624687239365)">
+<rect x="0" y="0" width="239.8" height="104.775" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<path d="M18.3,19.05 L170.7,19.05 L170.7,38.1 L221.5,38.1 L221.5,92.075 L18.3,92.075 Z" fill="url(#brand)" stroke="#006C65" stroke-width="0.65"/>
+<rect x="172.7" y="2" width="65.10000000000002" height="34" rx="1" fill="#FFEBCA" stroke="none" stroke-width="1"/>
+<text x="205.25" y="21" text-anchor="middle" font-size="6" font-weight="700" fill="#8B4A06">METER</text>
+</g>
+<g transform="translate(303 955) scale(0.9549624687239365)">
+<rect x="0" y="0" width="239.8" height="104.775" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="0" y="0" width="119.9" height="19.05" rx="0" fill="#009A44" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="12.7" height="104.775" rx="0" fill="#009A44" stroke="none" stroke-width="1"/>
+<g transform="skewX(-10)">
+<text x="62.95" y="13" text-anchor="middle" font-size="10.4" font-weight="700" fill="white">CERTIFIED MAIL®</text>
+</g>
+<g transform="translate(6.35 56.3875) rotate(-90)">
+<text x="0" y="1.5" text-anchor="middle" font-size="4" font-weight="700" fill="white">←   OFFICIAL USE ONLY   →</text>
+</g>
+<path d="M18.3,19.05 L170.7,19.05 L170.7,38.1 L221.5,38.1 L221.5,92.075 L18.3,92.075 Z" fill="url(#brand)" stroke="#006C65" stroke-width="0.65"/>
+<rect x="172.7" y="2" width="65.10000000000002" height="34" rx="1" fill="#FFEBCA" stroke="none" stroke-width="1"/>
+<text x="205.25" y="21" text-anchor="middle" font-size="6" font-weight="700" fill="#8B4A06">METER</text>
+</g>
+<rect x="50" y="1072" width="490" height="35" rx="6" fill="#E2EDF3" stroke="none" stroke-width="1"/>
+<text x="294" y="1096" text-anchor="middle" font-size="18" font-weight="700" fill="#102C42">PC Postage</text>
+<g transform="translate(57 1119) scale(0.9549624687239365)">
+<rect x="0" y="0" width="239.8" height="104.775" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="188.20625" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="186.61875" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="185.03125" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="181.85625000000002" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="178.68125" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="177.09375" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="175.50625000000002" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="18.3" y="19.05" width="203.2" height="73.025" rx="3" fill="url(#brand)" stroke="#006C65" stroke-width="0.65"/>
+</g>
+<g transform="translate(303 1119) scale(0.9549624687239365)">
+<rect x="0" y="0" width="239.8" height="104.775" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="0" y="0" width="119.9" height="19.05" rx="0" fill="#009A44" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="12.7" height="104.775" rx="0" fill="#009A44" stroke="none" stroke-width="1"/>
+<g transform="skewX(-10)">
+<text x="62.95" y="13" text-anchor="middle" font-size="10.4" font-weight="700" fill="white">CERTIFIED MAIL®</text>
+</g>
+<g transform="translate(6.35 56.3875) rotate(-90)">
+<text x="0" y="1.5" text-anchor="middle" font-size="4" font-weight="700" fill="white">←   OFFICIAL USE ONLY   →</text>
+</g>
+<rect x="188.20625" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="186.61875" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="185.03125" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="181.85625000000002" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="178.68125" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="177.09375" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="175.50625000000002" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="18.3" y="19.05" width="203.2" height="73.025" rx="3" fill="url(#brand)" stroke="#006C65" stroke-width="0.65"/>
+</g>
+<rect x="50" y="1254" width="490" height="48" rx="6" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="294" y="1285" text-anchor="middle" font-size="18" font-weight="700" fill="white">SHARED BACK   /   OPEN FLAP</text>
+<g transform="translate(68.0 1400) scale(1.884904086738949)">
+<rect x="0" y="0" width="239.8" height="104.775" rx="0" fill="white" stroke="#425F70" stroke-width="0.8"/>
+<path d="M0,0 L8,-12 L93.9,-38.1 L145.9,-38.1 L231.8,-12 L239.8,0 Z" fill="#FFEBCA" stroke="#8B4A06" stroke-width="0.7"/>
+<path d="M10,-10 L93.9,-35" fill="none" stroke="#8B4A06" stroke-width="3" stroke-dasharray="none"/>
+<path d="M93.9,-35 L145.9,-35" fill="none" stroke="#8B4A06" stroke-width="3" stroke-dasharray="none"/>
+<path d="M145.9,-35 L229.8,-10" fill="none" stroke="#8B4A06" stroke-width="3" stroke-dasharray="none"/>
+<path d="M0,104.775 L43,11.5 L69.9,14 L169.9,14 L196.8,11.5 L239.8,104.775 Z" fill="#E2F0FA" stroke="#155B97" stroke-width="0.65"/>
+<path d="M0,0 L19,4 L43,11.5 L69.9,14 L169.9,14 L196.8,11.5 L220.8,4 L239.8,0 Z" fill="#CCE3E5" stroke="#006C65" stroke-width="0.6"/>
+<path d="M0,0 L239.8,0" fill="none" stroke="#102C42" stroke-width="0.65" stroke-dasharray="2 1"/>
+<text x="119.9" y="-14" text-anchor="middle" font-size="8" font-weight="700" fill="#8B4A06">GUM</text>
+<text x="119.9" y="75.438" text-anchor="middle" font-size="9" font-weight="700" fill="#155B97">DIAGONAL SEAMS</text>
+</g>
+<text x="294" y="1790" text-anchor="middle" font-size="18" font-weight="700" fill="#102C42">Feed   9.4409 × 4.125″   /   239.8 × 104.775</text>
+<rect x="555" y="236" width="490" height="85" rx="9" fill="#102C42" stroke="none" stroke-width="1"/>
+<text x="573" y="288" text-anchor="start" font-size="32" font-weight="700" fill="white">6 × 9.5</text>
+<text x="1025" y="285" text-anchor="end" font-size="18" font-weight="700" fill="#9DEADA">HALF-FOLD</text>
+<rect x="555" y="332" width="490" height="338" rx="9" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="571" y="365" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Body</text>
+<text x="1028" y="365" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">9.4409 × 6″   /   239.8 × 152.4</text>
+<text x="571" y="405" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Window</text>
+<text x="1028" y="405" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">8 × 3.75″   /   203.2 × 95.25</text>
+<text x="571" y="445" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Left</text>
+<text x="1028" y="445" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">0.7205″  /  18.3</text>
+<text x="571" y="485" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Right</text>
+<text x="1028" y="485" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">0.7205″  /  18.3</text>
+<text x="571" y="525" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Top</text>
+<text x="1028" y="525" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">1.5″  /  38.1</text>
+<text x="571" y="565" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Bottom</text>
+<text x="1028" y="565" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">0.75″  /  19.05</text>
+<text x="571" y="605" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Band</text>
+<text x="1028" y="605" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">4.7205 × 0.75″   /   119.9 × 19.05</text>
+<text x="571" y="645" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Pocket ≥</text>
+<text x="1028" y="645" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">9.1299 × 5.7362″   /   231.9 × 145.7</text>
+<text x="677" y="717" text-anchor="middle" font-size="18" font-weight="700" fill="#006C65">NON-CERTIFIED</text>
+<text x="923" y="717" text-anchor="middle" font-size="18" font-weight="700" fill="#006C65">CERTIFIED MAIL</text>
+<rect x="555" y="744" width="490" height="35" rx="6" fill="#E2EDF3" stroke="none" stroke-width="1"/>
+<text x="799" y="768" text-anchor="middle" font-size="18" font-weight="700" fill="#102C42">Standard</text>
+<g transform="translate(562 791) scale(0.9549624687239365)">
+<rect x="0" y="0" width="239.8" height="152.4" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="18.3" y="38.1" width="203.2" height="95.25" rx="3" fill="url(#brand)" stroke="#006C65" stroke-width="0.65"/>
+</g>
+<g transform="translate(808 791) scale(0.9549624687239365)">
+<rect x="0" y="0" width="239.8" height="152.4" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="0" y="0" width="119.9" height="19.05" rx="0" fill="#009A44" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="12.7" height="152.4" rx="0" fill="#009A44" stroke="none" stroke-width="1"/>
+<g transform="skewX(-10)">
+<text x="62.95" y="13" text-anchor="middle" font-size="10.4" font-weight="700" fill="white">CERTIFIED MAIL®</text>
+</g>
+<g transform="translate(6.35 80.2) rotate(-90)">
+<text x="0" y="1.5" text-anchor="middle" font-size="4" font-weight="700" fill="white">←   OFFICIAL USE ONLY   →</text>
+</g>
+<rect x="18.3" y="38.1" width="203.2" height="95.25" rx="3" fill="url(#brand)" stroke="#006C65" stroke-width="0.65"/>
+</g>
+<rect x="555" y="990" width="490" height="35" rx="6" fill="#E2EDF3" stroke="none" stroke-width="1"/>
+<text x="799" y="1014" text-anchor="middle" font-size="18" font-weight="700" fill="#102C42">PC Postage</text>
+<g transform="translate(562 1037) scale(0.9549624687239365)">
+<rect x="0" y="0" width="239.8" height="152.4" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="188.20625" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="186.61875" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="185.03125" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="181.85625000000002" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="178.68125" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="177.09375" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="175.50625000000002" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="18.3" y="38.1" width="203.2" height="95.25" rx="3" fill="url(#brand)" stroke="#006C65" stroke-width="0.65"/>
+</g>
+<g transform="translate(808 1037) scale(0.9549624687239365)">
+<rect x="0" y="0" width="239.8" height="152.4" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="0" y="0" width="119.9" height="19.05" rx="0" fill="#009A44" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="12.7" height="152.4" rx="0" fill="#009A44" stroke="none" stroke-width="1"/>
+<g transform="skewX(-10)">
+<text x="62.95" y="13" text-anchor="middle" font-size="10.4" font-weight="700" fill="white">CERTIFIED MAIL®</text>
+</g>
+<g transform="translate(6.35 80.2) rotate(-90)">
+<text x="0" y="1.5" text-anchor="middle" font-size="4" font-weight="700" fill="white">←   OFFICIAL USE ONLY   →</text>
+</g>
+<rect x="188.20625" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="186.61875" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="185.03125" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="181.85625000000002" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="178.68125" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="177.09375" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="175.50625000000002" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="18.3" y="38.1" width="203.2" height="95.25" rx="3" fill="url(#brand)" stroke="#006C65" stroke-width="0.65"/>
+</g>
+<text x="799" y="1201" text-anchor="middle" font-size="18" font-weight="700" fill="#006C65">Top flap  •  Long edge opens</text>
+<rect x="555" y="1254" width="490" height="48" rx="6" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="799" y="1285" text-anchor="middle" font-size="18" font-weight="700" fill="white">SHARED BACK   /   OPEN FLAP</text>
+<g transform="translate(573.0 1400) scale(1.884904086738949)">
+<rect x="0" y="0" width="239.8" height="152.4" rx="0" fill="white" stroke="#425F70" stroke-width="0.8"/>
+<path d="M0,0 L8,-12 L93.9,-38.1 L145.9,-38.1 L231.8,-12 L239.8,0 Z" fill="#FFEBCA" stroke="#8B4A06" stroke-width="0.7"/>
+<path d="M10,-10 L93.9,-35" fill="none" stroke="#8B4A06" stroke-width="3" stroke-dasharray="none"/>
+<path d="M93.9,-35 L145.9,-35" fill="none" stroke="#8B4A06" stroke-width="3" stroke-dasharray="none"/>
+<path d="M145.9,-35 L229.8,-10" fill="none" stroke="#8B4A06" stroke-width="3" stroke-dasharray="none"/>
+<path d="M0,152.4 L43,11.5 L69.9,14 L169.9,14 L196.8,11.5 L239.8,152.4 Z" fill="#E2F0FA" stroke="#155B97" stroke-width="0.65"/>
+<path d="M0,0 L19,4 L43,11.5 L69.9,14 L169.9,14 L196.8,11.5 L220.8,4 L239.8,0 Z" fill="#CCE3E5" stroke="#006C65" stroke-width="0.6"/>
+<path d="M0,0 L239.8,0" fill="none" stroke="#102C42" stroke-width="0.65" stroke-dasharray="2 1"/>
+<text x="119.9" y="-14" text-anchor="middle" font-size="8" font-weight="700" fill="#8B4A06">GUM</text>
+<text x="119.9" y="109.728" text-anchor="middle" font-size="9" font-weight="700" fill="#155B97">DIAGONAL SEAMS</text>
+</g>
+<text x="799" y="1790" text-anchor="middle" font-size="18" font-weight="700" fill="#102C42">Feed   9.4409 × 6″   /   239.8 × 152.4</text>
+<rect x="1060" y="236" width="490" height="85" rx="9" fill="#102C42" stroke="none" stroke-width="1"/>
+<text x="1078" y="288" text-anchor="start" font-size="32" font-weight="700" fill="white">9 × 12</text>
+<text x="1530" y="285" text-anchor="end" font-size="18" font-weight="700" fill="#9DEADA">FLAT   /   PORTRAIT</text>
+<rect x="1060" y="332" width="490" height="338" rx="9" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="1076" y="365" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Body</text>
+<text x="1533" y="365" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">9 × 11.9409″   /   228.6 × 303.3</text>
+<text x="1076" y="405" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Window</text>
+<text x="1533" y="405" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">7.5 × 4.25″   /   190.5 × 107.95</text>
+<text x="1076" y="445" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Left</text>
+<text x="1533" y="445" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">0.8091″  /  20.55</text>
+<text x="1076" y="485" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Right</text>
+<text x="1533" y="485" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">0.6909″  /  17.55</text>
+<text x="1076" y="525" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Top</text>
+<text x="1533" y="525" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">1.5″  /  38.1</text>
+<text x="1076" y="565" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Bottom</text>
+<text x="1533" y="565" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">6.1909″  /  157.25</text>
+<text x="1076" y="605" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Band</text>
+<text x="1533" y="605" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">4.5 × 0.75″   /   114.3 × 19.05</text>
+<text x="1076" y="645" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Pocket ≥</text>
+<text x="1533" y="645" text-anchor="end" font-size="19" font-weight="700" fill="#19374B">11.6299 × 8.7362″   /   295.4 × 221.9</text>
+<text x="1182" y="717" text-anchor="middle" font-size="18" font-weight="700" fill="#006C65">NON-CERTIFIED</text>
+<text x="1428" y="717" text-anchor="middle" font-size="18" font-weight="700" fill="#006C65">CERTIFIED MAIL</text>
+<rect x="1060" y="744" width="490" height="35" rx="6" fill="#E2EDF3" stroke="none" stroke-width="1"/>
+<text x="1304" y="768" text-anchor="middle" font-size="18" font-weight="700" fill="#102C42">Standard</text>
+<g transform="translate(1067 791) scale(1.0017497812773404)">
+<rect x="0" y="0" width="228.6" height="303.3" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="20.55" y="38.1" width="190.5" height="107.95" rx="3" fill="url(#brand)" stroke="#006C65" stroke-width="0.65"/>
+</g>
+<g transform="translate(1313 791) scale(1.0017497812773404)">
+<rect x="0" y="0" width="228.6" height="303.3" rx="1" fill="white" stroke="#425F70" stroke-width="0.65"/>
+<rect x="0" y="0" width="114.3" height="19.05" rx="0" fill="#009A44" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="12.7" height="303.3" rx="0" fill="#009A44" stroke="none" stroke-width="1"/>
+<g transform="skewX(-10)">
+<text x="60.15" y="13" text-anchor="middle" font-size="10.4" font-weight="700" fill="white">CERTIFIED MAIL®</text>
+</g>
+<g transform="translate(6.35 155.65) rotate(-90)">
+<text x="0" y="1.5" text-anchor="middle" font-size="4" font-weight="700" fill="white">←   OFFICIAL USE ONLY   →</text>
+</g>
+<rect x="20.55" y="38.1" width="190.5" height="107.95" rx="3" fill="url(#brand)" stroke="#006C65" stroke-width="0.65"/>
+</g>
+<text x="1304" y="1150" text-anchor="middle" font-size="19" font-weight="700" fill="#006C65">Flap on left  •  Rotate clockwise to feed</text>
+<rect x="1060" y="1254" width="490" height="48" rx="6" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="1304" y="1285" text-anchor="middle" font-size="18" font-weight="700" fill="white">SHARED BACK   /   OPEN FLAP</text>
+<g transform="translate(1078.0 1400) scale(1.4902736564457633)">
+<rect x="0" y="0" width="303.3" height="228.6" rx="0" fill="white" stroke="#425F70" stroke-width="0.8"/>
+<path d="M0,0 L8,-12 L125.65,-38.1 L177.65,-38.1 L295.3,-12 L303.3,0 Z" fill="#FFEBCA" stroke="#8B4A06" stroke-width="0.7"/>
+<path d="M10,-10 L125.65,-35" fill="none" stroke="#8B4A06" stroke-width="3" stroke-dasharray="none"/>
+<path d="M125.65,-35 L177.65,-35" fill="none" stroke="#8B4A06" stroke-width="3" stroke-dasharray="none"/>
+<path d="M177.65,-35 L293.3,-10" fill="none" stroke="#8B4A06" stroke-width="3" stroke-dasharray="none"/>
+<path d="M0,228.6 L43,11.5 L101.65,14 L201.65,14 L260.3,11.5 L303.3,228.6 Z" fill="#E2F0FA" stroke="#155B97" stroke-width="0.65"/>
+<path d="M0,0 L19,4 L43,11.5 L101.65,14 L201.65,14 L260.3,11.5 L284.3,4 L303.3,0 Z" fill="#CCE3E5" stroke="#006C65" stroke-width="0.6"/>
+<path d="M0,0 L303.3,0" fill="none" stroke="#102C42" stroke-width="0.65" stroke-dasharray="2 1"/>
+<text x="151.65" y="-14" text-anchor="middle" font-size="8" font-weight="700" fill="#8B4A06">GUM</text>
+<text x="151.65" y="164.59199999999998" text-anchor="middle" font-size="9" font-weight="700" fill="#155B97">DIAGONAL SEAMS</text>
+</g>
+<text x="1304" y="1790" text-anchor="middle" font-size="18" font-weight="700" fill="#102C42">Feed   11.9409 × 9″   /   303.3 × 228.6</text>
+<path d="M547,333 L547,1805" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<path d="M1052,333 L1052,1805" fill="none" stroke="#CBDBDE" stroke-width="1" stroke-dasharray="none"/>
+<text x="54" y="1844" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">Window margins use the reading view. Band is the Certified top block. Pocket is the minimum clear inside width × depth after gluing, in feed orientation,</text>
+<text x="54" y="1871" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">for US Letter sets under 3 mm on DS-200i. Measure the actual folded set and allow 16 mm extra width and 6 mm extra depth.</text>
+<path d="M50,1915 L1550,1915" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<g transform="translate(0 440)">
+<rect x="54" y="1504" width="45" height="34" rx="6" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="76" y="1528" text-anchor="middle" font-size="17" font-weight="700" fill="white">A</text>
+<text x="114" y="1530" text-anchor="start" font-size="25" font-weight="700" fill="#102C42">Throat profile   /   mirror at both ends</text>
+<rect x="52" y="1563" width="723" height="296" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<g transform="translate(85 1645) scale(4.2)">
+<path d="M0,0 L151,0" fill="none" stroke="#425F70" stroke-width="0.55" stroke-dasharray="2 1"/>
+<path d="M0,0 L0,40" fill="none" stroke="#102C42" stroke-width="0.6" stroke-dasharray="none"/>
+<path d="M0,0 L19,4" fill="none" stroke="#006C65" stroke-width="1" stroke-dasharray="none"/>
+<path d="M19,4 L43,11.5" fill="none" stroke="#006C65" stroke-width="1" stroke-dasharray="none"/>
+<path d="M43,11.5 L69.9,14" fill="none" stroke="#006C65" stroke-width="1" stroke-dasharray="none"/>
+<path d="M69.9,14 L150,14" fill="none" stroke="#006C65" stroke-width="1" stroke-dasharray="none"/>
+<path d="M19,-3 L19,15" fill="none" stroke="#425F70" stroke-width="0.4" stroke-dasharray="1 1"/>
+<rect x="18" y="3" width="2" height="2" rx="1" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="19" y="21" text-anchor="middle" font-size="5" font-weight="700" fill="#006C65">A</text>
+<path d="M43,-3 L43,22.5" fill="none" stroke="#425F70" stroke-width="0.4" stroke-dasharray="1 1"/>
+<rect x="42" y="10.5" width="2" height="2" rx="1" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="43" y="28.5" text-anchor="middle" font-size="5" font-weight="700" fill="#006C65">B</text>
+<path d="M105,-3 L105,25" fill="none" stroke="#425F70" stroke-width="0.4" stroke-dasharray="1 1"/>
+<rect x="104" y="13" width="2" height="2" rx="1" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="105" y="31" text-anchor="middle" font-size="5" font-weight="700" fill="#006C65">C</text>
+</g>
+<text x="82" y="1610" text-anchor="start" font-size="17" font-weight="700" fill="#425F70">FLAP CREASE</text>
+<text x="83" y="1833" text-anchor="start" font-size="18" font-weight="700" fill="#19374B">14 mm center depth across a 3.937″ / 100 mm flat span</text>
+<text x="815" y="1606" text-anchor="start" font-size="21" font-weight="700" fill="#006C65"></text>
+<text x="882" y="1606" text-anchor="start" font-size="21" font-weight="700" fill="#006C65">From side</text>
+<text x="1215" y="1606" text-anchor="start" font-size="21" font-weight="700" fill="#006C65">Depth from crease</text>
+<path d="M813,1627 L1549,1627" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<text x="815" y="1666" text-anchor="start" font-size="21" font-weight="700" fill="#006C65">A</text>
+<text x="882" y="1666" text-anchor="start" font-size="21" font-weight="400" fill="#19374B">0.748″  /  19</text>
+<text x="1215" y="1666" text-anchor="start" font-size="21" font-weight="400" fill="#19374B">0.1575″  /  4</text>
+<path d="M813,1687 L1549,1687" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<text x="815" y="1726" text-anchor="start" font-size="21" font-weight="700" fill="#006C65">B</text>
+<text x="882" y="1726" text-anchor="start" font-size="21" font-weight="400" fill="#19374B">1.6929″  /  43</text>
+<text x="1215" y="1726" text-anchor="start" font-size="21" font-weight="400" fill="#19374B">0.4528″  /  11.5</text>
+<path d="M813,1747 L1549,1747" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<text x="815" y="1786" text-anchor="start" font-size="21" font-weight="700" fill="#006C65">C</text>
+<text x="882" y="1786" text-anchor="start" font-size="21" font-weight="400" fill="#19374B">Center</text>
+<text x="1215" y="1786" text-anchor="start" font-size="21" font-weight="400" fill="#19374B">0.5512″  /  14</text>
+<path d="M813,1807 L1549,1807" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<text x="815" y="1842" text-anchor="start" font-size="18" font-weight="700" fill="#006C65">Point B   ±0.0197″ / 0.50 mm   •   FD 6212 §11.5</text>
+</g>
+<rect x="50" y="2325" width="490" height="279" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="70" y="2365" text-anchor="start" font-size="23" font-weight="700" fill="#102C42">Fold and seal</text>
+<text x="70" y="2404" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">Score the long edge for a flat opening. Use a</text>
+<text x="70" y="2431" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">tapered 1.5″ / 38.1 mm flap with a 2.0472″ / 52</text>
+<text x="70" y="2458" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">mm flat tip. Apply water-activated gum only on</text>
+<text x="70" y="2485" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">the contact strip. Keep seams flat and shoulders</text>
+<text x="70" y="2512" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">flush. No peel strip.</text>
+<rect x="555" y="2325" width="490" height="279" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="575" y="2365" text-anchor="start" font-size="23" font-weight="700" fill="#102C42">Stock and clear film</text>
+<text x="575" y="2404" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">Use 90 g/m² white wove and flat low-static film.</text>
+<text x="575" y="2431" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">Bond the perimeter within 0.0591″ / 1.5 mm of</text>
+<text x="575" y="2458" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">edges, including the meter step. No loose</text>
+<text x="575" y="2485" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">corners, wrinkles or exposed glue. Specify film</text>
+<text x="575" y="2512" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">gauge, stock caliper and bond width.</text>
+<rect x="1060" y="2325" width="490" height="279" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="1080" y="2365" text-anchor="start" font-size="23" font-weight="700" fill="#102C42">Production proof</text>
+<text x="1080" y="2404" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">Hold flap-edge length to ±0.0197″ / 0.50 mm and</text>
+<text x="1080" y="2431" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">window position to ±0.0138″ / 0.35 mm. Keep</text>
+<text x="1080" y="2458" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">opening sizes fixed. Return a dimensioned die</text>
+<text x="1080" y="2485" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">proof showing folds, gum, film and seams, plus</text>
+<text x="1080" y="2512" text-anchor="start" font-size="19" font-weight="400" fill="#425F70">samples of each cut.</text>
+<g transform="translate(0 475)">
+<rect x="52" y="2159" width="45" height="34" rx="6" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="74" y="2183" text-anchor="middle" font-size="17" font-weight="700" fill="white">B</text>
+<text x="112" y="2185" text-anchor="start" font-size="25" font-weight="700" fill="#102C42">PC Postage   /   FIM D</text>
+<rect x="823" y="2159" width="45" height="34" rx="6" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="845" y="2183" text-anchor="middle" font-size="17" font-weight="700" fill="white">C</text>
+<text x="883" y="2185" text-anchor="start" font-size="25" font-weight="700" fill="#102C42">Meter   /   #10 stepped corner</text>
+<rect x="52" y="2220" width="727" height="241" rx="9" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<rect x="820" y="2220" width="727" height="241" rx="9" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<g transform="translate(102 2288) scale(5.8)">
+<rect x="0" y="0" width="105" height="24" rx="0" fill="white" stroke="#425F70" stroke-width="0.3"/>
+<rect x="28.8" y="0" width="31.75" height="15.875" rx="0" fill="#D5F3EB" stroke="none" stroke-width="1"/>
+<rect x="53.40625" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="51.81875" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="50.23125" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="47.05625" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="43.88125" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="42.29375" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+<rect x="40.70625" y="0" width="0.79375" height="15.875" rx="0" fill="#111" stroke="none" stroke-width="1"/>
+</g>
+<path d="M416.36,2260 L711.0,2260" fill="none" stroke="#425F70" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M416.36,2254 L416.36,2266" fill="none" stroke="#425F70" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M711.0,2254 L711.0,2266" fill="none" stroke="#425F70" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="506.07875000000007" y="2248" width="115.2025" height="24" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="563.6800000000001" y="2266" text-anchor="middle" font-size="16" font-weight="700" fill="#425F70">2″ / 50.8 mm</text>
+<text x="405" y="2450" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Clear zone from right edge   1.75–3″ / 44.45–76.2 mm</text>
+<g transform="translate(873 2250) scale(4.9)">
+<rect x="0" y="0" width="121" height="39" rx="0" fill="white" stroke="#425F70" stroke-width="0.4"/>
+<path d="M0,19.05 L51.9,19.05 L51.9,38.1 L102.7,38.1 L102.7,39 L0,39 Z" fill="#D9F4EF" stroke="#006C65" stroke-width="0.5"/>
+</g>
+<path d="M1127,2318 L1376,2318" fill="none" stroke="#425F70" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M1127,2312 L1127,2324" fill="none" stroke="#425F70" stroke-width="1.5" stroke-dasharray="none"/>
+<path d="M1376,2312 L1376,2324" fill="none" stroke="#425F70" stroke-width="1.5" stroke-dasharray="none"/>
+<rect x="1193.89875" y="2306" width="115.2025" height="24" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="1251.5" y="2324" text-anchor="middle" font-size="16" font-weight="700" fill="#425F70">2″ / 50.8 mm</text>
+<text x="1388" y="2335" text-anchor="start" font-size="18" font-weight="700" fill="#8B4A06">1.5″</text>
+<text x="1388" y="2361" text-anchor="start" font-size="15" font-weight="700" fill="#8B4A06">38.1 mm</text>
+<path d="M1383,2250 L1383,2437" fill="none" stroke="#8B4A06" stroke-width="1.4" stroke-dasharray="none"/>
+</g>
+<text x="52" y="2975" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Reserve 1.25 × 0.625″ / 31.75 × 15.875 mm at the top. Rightmost bar ends 2″ /</text>
+<text x="52" y="2999" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">50.8 mm from right. Bars are 0.625″ high × 0.03125″ wide (15.875 × 0.794 mm).</text>
+<text x="52" y="3023" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Use USPS artwork at actual size only where authorized.</text>
+<text x="821" y="2975" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Keep the upper right corner solid. Remove 2 × 0.75″ / 50.8 × 19.05 mm from the</text>
+<text x="821" y="2999" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">opening. Start 6.7205″ / 170.7 mm from left. Step down to 1.5″ / 38.1 mm from top.</text>
+<text x="821" y="3023" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Gold shows reserved space only.</text>
+<a xlink:href="https://pe.usps.com/text/dmm300/202.htm" target="_blank"><title>https://pe.usps.com/text/dmm300/202.htm</title>
+<text x="52" y="3081" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">USPS DMM 202 §8   /   FIM D   111010111</text>
+<path d="M52,3086 L390.113125,3086" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://www.gpo.gov/docs/default-source/one-time-bid-pricing/640462_640465.pdf#page=6" target="_blank"><title>https://www.gpo.gov/docs/default-source/one-time-bid-pricing/640462_640465.pdf#page=6</title>
+<text x="819" y="3081" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">Certified Mail green   /   Print reference, p. 6</text>
+<path d="M819,3086 L1199.1796875,3086" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="3100" width="1500" height="101" rx="6" fill="#D9F4EF" stroke="none" stroke-width="1"/>
+<rect x="64" y="3113" width="155" height="74" rx="5" fill="#009A44" stroke="none" stroke-width="1"/>
+<text x="142" y="3158" text-anchor="middle" font-size="23" font-weight="700" fill="white">PMS 347</text>
+<text x="239" y="3130" text-anchor="start" font-size="20" font-weight="700" fill="#102C42">Certified Mail   •   White reverse on Pantone 347 green. Continue green onto the outside of the flap.</text>
+<text x="239" y="3159" text-anchor="start" font-size="19" font-weight="400" fill="#19374B">Left strip 0.5″ / 12.7 mm. Match spot ink on stock. Confirm custom artwork before printing. Screen green is approximate.</text>
+<text x="239" y="3187" text-anchor="start" font-size="19" font-weight="400" fill="#19374B">All versions   •   Repeat mailObjx.com in pale gray at 45° on the inside back panel. Keep ink off the film and gum.</text>
+<rect x="0" y="3214" width="1600" height="66" rx="0" fill="#102C42" stroke="none" stroke-width="1"/>
+<text x="52" y="3255" text-anchor="start" font-size="19" font-weight="700" fill="#9DEADA">HEADLOGIX    /    mailObjx</text>
+<text x="1548" y="3255" text-anchor="end" font-size="18" font-weight="700" fill="white">MANUFACTURER PROOF GUIDE    /    DO NOT SCALE DRAWINGS FOR TOOLING</text>
+</svg>
