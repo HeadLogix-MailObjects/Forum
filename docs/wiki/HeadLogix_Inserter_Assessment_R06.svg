@@ -1,0 +1,387 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="2680" viewBox="0 0 1600 2680" font-family="Inter,Arial,sans-serif"><title>HeadLogix | Inserter compatibility assessment</title><desc>Documented design limits   /   18 models   /   Original rectangular windows   /   Diagonal seams, 38.1 mm gummed flap, 90 g/m²</desc>
+<rect x="0" y="0" width="1600" height="2680" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="1600" height="202" rx="0" fill="#102C42" stroke="none" stroke-width="1"/>
+<rect x="0" y="0" width="14" height="202" rx="0" fill="#13B69F" stroke="none" stroke-width="1"/>
+<text x="54" y="47" text-anchor="start" font-size="21" font-weight="700" fill="#9DEADA">HEADLOGIX    /    mailObjx      •      ENGINEERING</text>
+<text x="1548" y="47" text-anchor="end" font-size="19" font-weight="700" fill="white">30 DEC 2026     /     REV 06     /     02</text>
+<text x="52" y="118" text-anchor="start" font-size="54" font-weight="700" fill="white">Inserter compatibility assessment</text>
+<text x="54" y="166" text-anchor="start" font-size="23" font-weight="400" fill="#D6E6F0">Documented design limits   /   18 models   /   Original rectangular windows   /   Diagonal seams, 38.1 mm gummed flap, 90 g/m²</text>
+<rect x="50" y="227" width="490" height="150" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="70" y="268" text-anchor="start" font-size="29" font-weight="700" fill="#102C42">#10</text>
+<text x="517" y="266" text-anchor="end" font-size="19" font-weight="700" fill="#006C65">Tri-fold</text>
+<text x="70" y="312" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Body</text>
+<text x="175" y="312" text-anchor="start" font-size="21" font-weight="700" fill="#102C42">239.8 × 104.775</text>
+<text x="70" y="350" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Window</text>
+<text x="175" y="350" text-anchor="start" font-size="21" font-weight="700" fill="#006C65">203.2 × 73.025   /   84.7%</text>
+<rect x="555" y="227" width="490" height="150" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="575" y="268" text-anchor="start" font-size="29" font-weight="700" fill="#102C42">6 × 9.5</text>
+<text x="1022" y="266" text-anchor="end" font-size="19" font-weight="700" fill="#006C65">Half-fold</text>
+<text x="575" y="312" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Body</text>
+<text x="680" y="312" text-anchor="start" font-size="21" font-weight="700" fill="#102C42">239.8 × 152.4</text>
+<text x="575" y="350" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Window</text>
+<text x="680" y="350" text-anchor="start" font-size="21" font-weight="700" fill="#006C65">203.2 × 95.25   /   84.7%</text>
+<rect x="1060" y="227" width="490" height="150" rx="10" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="1080" y="268" text-anchor="start" font-size="29" font-weight="700" fill="#102C42">9 × 12</text>
+<text x="1527" y="266" text-anchor="end" font-size="19" font-weight="700" fill="#006C65">Unfolded</text>
+<text x="1080" y="312" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Body</text>
+<text x="1185" y="312" text-anchor="start" font-size="21" font-weight="700" fill="#102C42">303.3 × 228.6</text>
+<text x="1080" y="350" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Window</text>
+<text x="1185" y="350" text-anchor="start" font-size="21" font-weight="700" fill="#006C65">107.95 × 190.5   /   35.6%</text>
+<text x="52" y="415" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">Feed view in mm. Width tolerance ±0.5. Percentages show window / body width. Top margins in order are 19.05, 38.10 and 19.05.</text>
+<rect x="50" y="449" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="123.5" y="472" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<text x="204" y="472" text-anchor="start" font-size="16" font-weight="700" fill="#19374B">Open conditions</text>
+<rect x="426" y="449" width="147" height="34" rx="7" fill="#FFF0D6" stroke="none" stroke-width="1"/>
+<text x="499.5" y="472" text-anchor="middle" font-size="17" font-weight="700" fill="#8B4A06">Check D</text>
+<text x="580" y="472" text-anchor="start" font-size="16" font-weight="700" fill="#19374B">Conditional on throat</text>
+<rect x="820" y="449" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="893.5" y="472" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="974" y="472" text-anchor="start" font-size="16" font-weight="700" fill="#19374B">Size exceeds limit</text>
+<rect x="1190" y="449" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="1263.5" y="472" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Window fails</text>
+<text x="1344" y="472" text-anchor="start" font-size="16" font-weight="700" fill="#19374B">Opening violates rule</text>
+<rect x="50" y="507" width="1500" height="55" rx="6" fill="#102C42" stroke="none" stroke-width="1"/>
+<text x="66" y="542" text-anchor="start" font-size="17" font-weight="700" fill="white">BRAND / MODEL</text>
+<text x="421" y="542" text-anchor="start" font-size="17" font-weight="700" fill="white">#10</text>
+<text x="558" y="542" text-anchor="start" font-size="17" font-weight="700" fill="white">6 × 9.5</text>
+<text x="724" y="542" text-anchor="start" font-size="17" font-weight="700" fill="white">9 × 12</text>
+<text x="862" y="542" text-anchor="start" font-size="17" font-weight="700" fill="white">DECIDING FACTOR</text>
+<text x="1472" y="542" text-anchor="start" font-size="17" font-weight="700" fill="white">REF.</text>
+<rect x="50" y="562" width="1500" height="48" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="66" y="593" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">Pitney Bowes   Relay 2500</text>
+<rect x="365" y="569" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="438.5" y="592" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="530" y="569" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="603.5" y="592" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="695" y="569" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="592" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="862" y="593" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">242 × 164 max. Flap and throat fit. Allow 6 mm per side.</text>
+<a xlink:href="https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-2500-3500-4500-user-guide-en.pdf#page=151" target="_blank"><title>https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-2500-3500-4500-user-guide-en.pdf#page=151</title>
+<text x="1480" y="593" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">01</text>
+<path d="M1480,598 L1499.8984375,598" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="610" width="1500" height="48" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1"/>
+<text x="66" y="641" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">Pitney Bowes   Relay 3500</text>
+<rect x="365" y="617" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="438.5" y="640" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="530" y="617" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="603.5" y="640" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="695" y="617" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="640" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="862" y="641" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">242 × 164 max. Flap and throat fit. Allow 6 mm per side.</text>
+<a xlink:href="https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-2500-3500-4500-user-guide-en.pdf#page=151" target="_blank"><title>https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-2500-3500-4500-user-guide-en.pdf#page=151</title>
+<text x="1480" y="641" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">01</text>
+<path d="M1480,646 L1499.8984375,646" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="658" width="1500" height="48" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="66" y="689" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">Pitney Bowes   Relay 4500</text>
+<rect x="365" y="665" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="438.5" y="688" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="530" y="665" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="603.5" y="688" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="695" y="665" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="688" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="862" y="689" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">242 × 164 max. Flap and throat fit. Allow 6 mm per side.</text>
+<a xlink:href="https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-2500-3500-4500-user-guide-en.pdf#page=151" target="_blank"><title>https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-2500-3500-4500-user-guide-en.pdf#page=151</title>
+<text x="1480" y="689" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">01</text>
+<path d="M1480,694 L1499.8984375,694" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="706" width="1500" height="48" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1"/>
+<text x="66" y="737" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">Pitney Bowes   Relay 5000</text>
+<rect x="365" y="713" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="438.5" y="736" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="530" y="713" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="603.5" y="736" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="695" y="713" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="736" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="862" y="737" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">266 max. width even for flats. Letter stock ≤90 g/m².</text>
+<a xlink:href="https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-5-6-7-8-op-guide.pdf#page=124" target="_blank"><title>https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-5-6-7-8-op-guide.pdf#page=124</title>
+<text x="1480" y="737" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">02</text>
+<path d="M1480,742 L1503.4759375,742" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="754" width="1500" height="48" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="66" y="785" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">Pitney Bowes   Relay 6000</text>
+<rect x="365" y="761" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="438.5" y="784" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="530" y="761" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="603.5" y="784" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="695" y="761" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="784" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="862" y="785" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">266 max. width even for flats. Letter stock ≤90 g/m².</text>
+<a xlink:href="https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-5-6-7-8-op-guide.pdf#page=124" target="_blank"><title>https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-5-6-7-8-op-guide.pdf#page=124</title>
+<text x="1480" y="785" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">02</text>
+<path d="M1480,790 L1503.4759375,790" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="802" width="1500" height="48" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1"/>
+<text x="66" y="833" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">Pitney Bowes   Relay 7000</text>
+<rect x="365" y="809" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="438.5" y="832" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="530" y="809" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="603.5" y="832" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="695" y="809" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="832" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="862" y="833" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">266 max. width even for flats. Letter stock ≤90 g/m².</text>
+<a xlink:href="https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-5-6-7-8-op-guide.pdf#page=124" target="_blank"><title>https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-5-6-7-8-op-guide.pdf#page=124</title>
+<text x="1480" y="833" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">02</text>
+<path d="M1480,838 L1503.4759375,838" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="850" width="1500" height="48" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="66" y="881" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">Pitney Bowes   Relay 8000</text>
+<rect x="365" y="857" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="438.5" y="880" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="530" y="857" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="603.5" y="880" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="695" y="857" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="880" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="862" y="881" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">266 max. width even for flats. Letter stock ≤90 g/m².</text>
+<a xlink:href="https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-5-6-7-8-op-guide.pdf#page=124" target="_blank"><title>https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-5-6-7-8-op-guide.pdf#page=124</title>
+<text x="1480" y="881" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">02</text>
+<path d="M1480,886 L1503.4759375,886" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="898" width="1500" height="48" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1"/>
+<text x="66" y="929" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">Pitney Bowes   Relay 9000</text>
+<rect x="365" y="905" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="438.5" y="928" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="530" y="905" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="603.5" y="928" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="695" y="905" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="768.5" y="928" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<text x="862" y="929" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">Patch rule and #10 rounding. See A.</text>
+<a xlink:href="https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en/relay-9000-operator-guide.pdf#page=150" target="_blank"><title>https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en/relay-9000-operator-guide.pdf#page=150</title>
+<text x="1480" y="929" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">03</text>
+<path d="M1480,934 L1503.7571875,934" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="946" width="1500" height="48" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="66" y="977" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">Quadient   DS-75i</text>
+<rect x="365" y="953" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="438.5" y="976" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="530" y="953" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="603.5" y="976" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="695" y="953" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="976" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="862" y="977" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">248 × 162 max. Confirm set and window geometry.</text>
+<a xlink:href="https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-75i/standalone%2Bmedia/operations/user%2Bguide/user%2Bguide.pdf?sc_AL=9&amp;sc_Lang=en-CA#page=134" target="_blank"><title>https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-75i/standalone%2Bmedia/operations/user%2Bguide/user%2Bguide.pdf?sc_AL=9&amp;sc_Lang=en-CA#page=134</title>
+<text x="1480" y="977" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">04</text>
+<path d="M1480,982 L1504.31125,982" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="994" width="1500" height="48" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1"/>
+<text x="66" y="1025" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">Quadient   DS-95i</text>
+<rect x="365" y="1001" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="438.5" y="1024" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="530" y="1001" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="603.5" y="1024" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="695" y="1001" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="1024" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="862" y="1025" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">248 × 162 max. Secondary sources only. See 16.</text>
+<a xlink:href="https://neosys.com.sg/product/mail-inserting-machine-ds-95i" target="_blank"><title>https://neosys.com.sg/product/mail-inserting-machine-ds-95i</title>
+<text x="1480" y="1025" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">05</text>
+<path d="M1480,1030 L1503.3353125,1030" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="1042" width="1500" height="48" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="66" y="1073" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">Quadient   DS-200i</text>
+<rect x="365" y="1049" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="438.5" y="1072" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="530" y="1049" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="603.5" y="1072" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<rect x="695" y="1049" width="147" height="34" rx="7" fill="#DDF4EC" stroke="none" stroke-width="1"/>
+<text x="768.5" y="1072" text-anchor="middle" font-size="17" font-weight="700" fill="#006C65">Conditional</text>
+<text x="862" y="1073" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">All formats listed. Internal clearance governs. See 15.</text>
+<a xlink:href="https://irp.cdn-website.com/072c869b/files/uploaded/ds-200i.pdf#page=4" target="_blank"><title>https://irp.cdn-website.com/072c869b/files/uploaded/ds-200i.pdf#page=4</title>
+<text x="1480" y="1073" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">06</text>
+<path d="M1480,1078 L1503.8275,1078" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="1090" width="1500" height="48" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1"/>
+<text x="66" y="1121" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">Quadient   DS-700iQ</text>
+<rect x="365" y="1097" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="438.5" y="1120" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Window fails</text>
+<rect x="530" y="1097" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="603.5" y="1120" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Window fails</text>
+<rect x="695" y="1097" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="1120" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Window fails</text>
+<text x="862" y="1121" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">Width or flap offset fails Fig. 15.3. See B.</text>
+<a xlink:href="https://tenders-s3-storage.eu-central-1.linodeobjects.com/2024/05/22199/attachment/CAM8080_Envelope_Reqirements.pdf" target="_blank"><title>https://tenders-s3-storage.eu-central-1.linodeobjects.com/2024/05/22199/attachment/CAM8080_Envelope_Reqirements.pdf</title>
+<text x="1480" y="1121" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">07</text>
+<path d="M1480,1126 L1502.2553125,1126" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="1138" width="1500" height="48" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="66" y="1169" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">Formax   FD 6204</text>
+<rect x="365" y="1145" width="147" height="34" rx="7" fill="#FFF0D6" stroke="none" stroke-width="1"/>
+<text x="438.5" y="1168" text-anchor="middle" font-size="17" font-weight="700" fill="#8B4A06">Check D</text>
+<rect x="530" y="1145" width="147" height="34" rx="7" fill="#FFF0D6" stroke="none" stroke-width="1"/>
+<text x="603.5" y="1168" text-anchor="middle" font-size="17" font-weight="700" fill="#8B4A06">Check D</text>
+<rect x="695" y="1145" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="1168" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="862" y="1169" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">248 × 162 max. D 10–35. Set ≤2.5.</text>
+<a xlink:href="https://formax.com/wp-content/uploads/2023/09/6204-Series-Op-Manual.pdf#page=80" target="_blank"><title>https://formax.com/wp-content/uploads/2023/09/6204-Series-Op-Manual.pdf#page=80</title>
+<text x="1480" y="1169" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">08</text>
+<path d="M1480,1174 L1503.855625,1174" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="1186" width="1500" height="48" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1"/>
+<text x="66" y="1217" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">Formax   FD 6212 Basic 2</text>
+<rect x="365" y="1193" width="147" height="34" rx="7" fill="#FFF0D6" stroke="none" stroke-width="1"/>
+<text x="438.5" y="1216" text-anchor="middle" font-size="17" font-weight="700" fill="#8B4A06">Check D</text>
+<rect x="530" y="1193" width="147" height="34" rx="7" fill="#FFF0D6" stroke="none" stroke-width="1"/>
+<text x="603.5" y="1216" text-anchor="middle" font-size="17" font-weight="700" fill="#8B4A06">Check D</text>
+<rect x="695" y="1193" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="1216" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="862" y="1217" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">248 × 162 max. D 10–35 at 43 from edge. See C.</text>
+<a xlink:href="https://formax.com/wp-content/uploads/2026/07/6212-Operator-Manual.pdf#page=191" target="_blank"><title>https://formax.com/wp-content/uploads/2026/07/6212-Operator-Manual.pdf#page=191</title>
+<text x="1480" y="1217" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">09</text>
+<path d="M1480,1222 L1503.8275,1222" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="1234" width="1500" height="48" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="66" y="1265" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">Formax   FD 6406</text>
+<rect x="365" y="1241" width="147" height="34" rx="7" fill="#FFF0D6" stroke="none" stroke-width="1"/>
+<text x="438.5" y="1264" text-anchor="middle" font-size="17" font-weight="700" fill="#8B4A06">Check D</text>
+<rect x="530" y="1241" width="147" height="34" rx="7" fill="#FFF0D6" stroke="none" stroke-width="1"/>
+<text x="603.5" y="1264" text-anchor="middle" font-size="17" font-weight="700" fill="#8B4A06">Check D</text>
+<rect x="695" y="1241" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="1264" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="862" y="1265" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">248 × 162 max. Check D and set ≤2.5.</text>
+<a xlink:href="https://www.formax.com/sites/formax.com/files/6406%20Series%20Operator%20Manual.pdf#page=138" target="_blank"><title>https://www.formax.com/sites/formax.com/files/6406%20Series%20Operator%20Manual.pdf#page=138</title>
+<text x="1480" y="1265" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">10</text>
+<path d="M1480,1270 L1499.8984375,1270" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="1282" width="1500" height="48" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1"/>
+<text x="66" y="1313" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">FP Mailing   FPi 2700</text>
+<rect x="365" y="1289" width="147" height="34" rx="7" fill="#FFF0D6" stroke="none" stroke-width="1"/>
+<text x="438.5" y="1312" text-anchor="middle" font-size="17" font-weight="700" fill="#8B4A06">Check D</text>
+<rect x="530" y="1289" width="147" height="34" rx="7" fill="#FFF0D6" stroke="none" stroke-width="1"/>
+<text x="603.5" y="1312" text-anchor="middle" font-size="17" font-weight="700" fill="#8B4A06">Check D</text>
+<rect x="695" y="1289" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="1312" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="862" y="1313" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">248 × 162 max. D 10–75. Set ≤2.</text>
+<a xlink:href="https://download.fp-usa.com/product_docs/FPi-2700/FPi-2700-english.pdf#page=120" target="_blank"><title>https://download.fp-usa.com/product_docs/FPi-2700/FPi-2700-english.pdf#page=120</title>
+<text x="1480" y="1313" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">11</text>
+<path d="M1480,1318 L1495.519375,1318" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="1330" width="1500" height="48" rx="0" fill="white" stroke="none" stroke-width="1"/>
+<text x="66" y="1361" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">FP Mailing   FPi 4700</text>
+<rect x="365" y="1337" width="147" height="34" rx="7" fill="#FFF0D6" stroke="none" stroke-width="1"/>
+<text x="438.5" y="1360" text-anchor="middle" font-size="17" font-weight="700" fill="#8B4A06">Check D</text>
+<rect x="530" y="1337" width="147" height="34" rx="7" fill="#FFF0D6" stroke="none" stroke-width="1"/>
+<text x="603.5" y="1360" text-anchor="middle" font-size="17" font-weight="700" fill="#8B4A06">Check D</text>
+<rect x="695" y="1337" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="1360" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="862" y="1361" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">248 × 162 max. D 10–35. Set ≤2.5.</text>
+<a xlink:href="https://download.fp-usa.com/product_docs/FPi-4700/FPi-4700-User-Guide-EN-Feb-2-2020.pdf#page=134" target="_blank"><title>https://download.fp-usa.com/product_docs/FPi-4700/FPi-4700-User-Guide-EN-Feb-2-2020.pdf#page=134</title>
+<text x="1480" y="1361" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">12</text>
+<path d="M1480,1366 L1499.096875,1366" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="50" y="1378" width="1500" height="48" rx="0" fill="#F5F8FA" stroke="none" stroke-width="1"/>
+<text x="66" y="1409" text-anchor="start" font-size="19" font-weight="700" fill="#102C42">FP Mailing   FPi 5600</text>
+<rect x="365" y="1385" width="147" height="34" rx="7" fill="#FFF0D6" stroke="none" stroke-width="1"/>
+<text x="438.5" y="1408" text-anchor="middle" font-size="17" font-weight="700" fill="#8B4A06">Check D</text>
+<rect x="530" y="1385" width="147" height="34" rx="7" fill="#FFF0D6" stroke="none" stroke-width="1"/>
+<text x="603.5" y="1408" text-anchor="middle" font-size="17" font-weight="700" fill="#8B4A06">Check D</text>
+<rect x="695" y="1385" width="147" height="34" rx="7" fill="#FFE4DE" stroke="none" stroke-width="1"/>
+<text x="768.5" y="1408" text-anchor="middle" font-size="17" font-weight="700" fill="#A33423">Body fails</text>
+<text x="862" y="1409" text-anchor="start" font-size="18" font-weight="400" fill="#19374B">248 × 162 max. D 10–75. Set ≤2.5.</text>
+<a xlink:href="https://download.fp-usa.com/product_docs/FPi-5600/FPi-5600-Users-Guide.pdf#page=101" target="_blank"><title>https://download.fp-usa.com/product_docs/FPi-5600/FPi-5600-Users-Guide.pdf#page=101</title>
+<text x="1480" y="1409" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">13</text>
+<path d="M1480,1414 L1499.378125,1414" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<path d="M50,1427 L1550,1427" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<rect x="50" y="1450" width="739" height="235" rx="12" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="69" y="1489" text-anchor="start" font-size="23" font-weight="700" fill="#102C42">A    Relay 9000   /   §9, pp. 147–153</text>
+<text x="69" y="1527" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">The openings cover 59%, 53% and 29.7% of the face. The manual requires</text>
+<text x="69" y="1551" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">testing at ≥⅓ film coverage, including overlap. It recommends 6 mm of roller</text>
+<text x="69" y="1575" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">contact on paper. The #10 meets the 4⅛ in minimum but is 0.225 mm below the</text>
+<text x="69" y="1599" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">rounded 105 mm figure. Confirm governing units.</text>
+<rect x="810" y="1450" width="739" height="235" rx="12" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="829" y="1489" text-anchor="start" font-size="23" font-weight="700" fill="#102C42">B    DS-700iQ   /   p. 215, Fig. 15.3</text>
+<text x="829" y="1527" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Window width must be below 40% and the top margin at least 20 mm. Both</text>
+<text x="829" y="1551" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">smaller windows are 84.7% wide. The #10 also misses the top limit by 0.95 mm.</text>
+<text x="829" y="1575" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">The 9 × 12 passes width at 35.6% but misses the top limit by 0.95 mm. Plain</text>
+<text x="829" y="1599" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">stock with MACH 9DS is a separate option [14].</text>
+<rect x="50" y="1698" width="739" height="235" rx="12" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="69" y="1737" text-anchor="start" font-size="23" font-weight="700" fill="#102C42">C    FD 6212   /   §11.5, p. 186</text>
+<text x="69" y="1775" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Both smaller bodies, the 38.1 mm flap and 90 g/m² stock fit. D is measured 43</text>
+<text x="69" y="1799" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">mm from the edge. A straight slope to the 14 mm center over a 100 mm flat span</text>
+<text x="69" y="1823" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">implies D ≈ 8.6 mm, below 10 mm. Specify the side profile on the die. No</text>
+<text x="69" y="1847" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">numeric window maximum was found in this table.</text>
+<rect x="810" y="1698" width="739" height="235" rx="12" fill="#EFF5F6" stroke="none" stroke-width="1"/>
+<text x="829" y="1737" text-anchor="start" font-size="23" font-weight="700" fill="#102C42">D    DS-200i   /   §10, pp. 91–94</text>
+<text x="829" y="1775" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">For sets under 3 mm, internal width and depth must exceed the set by at least</text>
+<text x="829" y="1799" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">16 and 6 mm respectively. For sets over 3 and under 6 mm, use 19 and 12 mm.</text>
+<text x="829" y="1823" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">Nominal format support does not establish usable pocket size or custom</text>
+<text x="829" y="1847" text-anchor="start" font-size="18" font-weight="400" fill="#425F70">window approval. No verified 20 mm rule here.</text>
+<rect x="52" y="1962" width="45" height="34" rx="6" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="74" y="1986" text-anchor="middle" font-size="17" font-weight="700" fill="white">01</text>
+<text x="112" y="1988" text-anchor="start" font-size="25" font-weight="700" fill="#102C42">How to read the matrix</text>
+<text x="54" y="2032" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">Conditional means the nominal format fits but the full design is not documented as approved. Check D flags a missing throat dimension. If a straight</text>
+<text x="54" y="2060" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">edge gives less than the specified minimum, that profile fails. Use each manual’s measurement point. Body and window failures identify explicit</text>
+<text x="54" y="2088" text-anchor="start" font-size="20" font-weight="400" fill="#425F70">conflicts. The stepped Meter die and windowless stock are excluded.</text>
+<path d="M50,2145 L1550,2145" fill="none" stroke="#CBDBDE" stroke-width="2" stroke-dasharray="none"/>
+<rect x="52" y="2165" width="45" height="34" rx="6" fill="#006C65" stroke="none" stroke-width="1"/>
+<text x="74" y="2189" text-anchor="middle" font-size="17" font-weight="700" fill="white">02</text>
+<text x="112" y="2191" text-anchor="start" font-size="25" font-weight="700" fill="#102C42">Technical sources</text>
+<text x="1546" y="2190" text-anchor="end" font-size="18" font-weight="400" fill="#425F70">Select any reference in the standalone SVG to open its source.</text>
+<a xlink:href="https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-2500-3500-4500-user-guide-en.pdf#page=151" target="_blank"><title>https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-2500-3500-4500-user-guide-en.pdf#page=151</title>
+<text x="54" y="2231" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">01   Relay 2500–4500   •   pp. 151–152</text>
+<path d="M54,2236 L375.1340625,2236" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-5-6-7-8-op-guide.pdf#page=124" target="_blank"><title>https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en-in/relay-5-6-7-8-op-guide.pdf#page=124</title>
+<text x="54" y="2270" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">02   Relay 5000–8000   •   §7, pp. 7-7 to 7-10</text>
+<path d="M54,2275 L435.7828125,2275" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en/relay-9000-operator-guide.pdf#page=150" target="_blank"><title>https://www.pitneybowes.com/content/dam/support/product-documentation/relay-inserters/en/relay-9000-operator-guide.pdf#page=150</title>
+<text x="54" y="2309" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">03   Relay 9000   •   §9, pp. 147–153</text>
+<path d="M54,2314 L358.723125,2314" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-75i/standalone%2Bmedia/operations/user%2Bguide/user%2Bguide.pdf?sc_AL=9&amp;sc_Lang=en-CA#page=134" target="_blank"><title>https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-75i/standalone%2Bmedia/operations/user%2Bguide/user%2Bguide.pdf?sc_AL=9&amp;sc_Lang=en-CA#page=134</title>
+<text x="54" y="2348" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">04   DS-75i   •   Envelope and set limits</text>
+<path d="M54,2353 L386.083125,2353" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://neosys.com.sg/product/mail-inserting-machine-ds-95i" target="_blank"><title>https://neosys.com.sg/product/mail-inserting-machine-ds-95i</title>
+<text x="54" y="2387" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">05   DS-95i   •   Dealer specification, body only</text>
+<path d="M54,2392 L458.38125,2392" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://irp.cdn-website.com/072c869b/files/uploaded/ds-200i.pdf#page=4" target="_blank"><title>https://irp.cdn-website.com/072c869b/files/uploaded/ds-200i.pdf#page=4</title>
+<text x="54" y="2426" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">06   DS-200i   •   US formats, brochure p. 4</text>
+<path d="M54,2431 L423.09,2431" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://tenders-s3-storage.eu-central-1.linodeobjects.com/2024/05/22199/attachment/CAM8080_Envelope_Reqirements.pdf" target="_blank"><title>https://tenders-s3-storage.eu-central-1.linodeobjects.com/2024/05/22199/attachment/CAM8080_Envelope_Reqirements.pdf</title>
+<text x="54" y="2465" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">07   DS-700iQ   •   Service guide, Figs. 15.1–3</text>
+<path d="M54,2470 L437.731875,2470" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://formax.com/wp-content/uploads/2023/09/6204-Series-Op-Manual.pdf#page=80" target="_blank"><title>https://formax.com/wp-content/uploads/2023/09/6204-Series-Op-Manual.pdf#page=80</title>
+<text x="54" y="2504" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">08   FD 6204   •   Envelope and set limits</text>
+<path d="M54,2509 L401.72625,2509" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://formax.com/wp-content/uploads/2026/07/6212-Operator-Manual.pdf#page=191" target="_blank"><title>https://formax.com/wp-content/uploads/2026/07/6212-Operator-Manual.pdf#page=191</title>
+<text x="805" y="2231" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">09   FD 6212   •   §11.5, pp. 185–186</text>
+<path d="M805,2236 L1101.0915625,2236" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://www.formax.com/sites/formax.com/files/6406%20Series%20Operator%20Manual.pdf#page=138" target="_blank"><title>https://www.formax.com/sites/formax.com/files/6406%20Series%20Operator%20Manual.pdf#page=138</title>
+<text x="805" y="2270" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">10   FD 6406   •   Operator manual p. 133</text>
+<path d="M805,2275 L1150.79125,2275" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://download.fp-usa.com/product_docs/FPi-2700/FPi-2700-english.pdf#page=120" target="_blank"><title>https://download.fp-usa.com/product_docs/FPi-2700/FPi-2700-english.pdf#page=120</title>
+<text x="805" y="2309" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">11   FPi 2700   •   Envelope and set limits</text>
+<path d="M805,2314 L1146.3953125,2314" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://download.fp-usa.com/product_docs/FPi-4700/FPi-4700-User-Guide-EN-Feb-2-2020.pdf#page=134" target="_blank"><title>https://download.fp-usa.com/product_docs/FPi-4700/FPi-4700-User-Guide-EN-Feb-2-2020.pdf#page=134</title>
+<text x="805" y="2348" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">12   FPi 4700   •   Envelope and set limits</text>
+<path d="M805,2353 L1150.808125,2353" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://download.fp-usa.com/product_docs/FPi-5600/FPi-5600-Users-Guide.pdf#page=101" target="_blank"><title>https://download.fp-usa.com/product_docs/FPi-5600/FPi-5600-Users-Guide.pdf#page=101</title>
+<text x="805" y="2387" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">13   FPi 5600   •   Envelope and set limits</text>
+<path d="M805,2392 L1151.6153125,2392" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-700iq/standalone%2Bmedia/mach%2B9ds%2Bcolour%2Bdep/operations/700iq-user-cdep.pdf?sc_AL=9&amp;sc_Lang=ja-JP#page=76" target="_blank"><title>https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-700iq/standalone%2Bmedia/mach%2B9ds%2Bcolour%2Bdep/operations/700iq-user-cdep.pdf?sc_AL=9&amp;sc_Lang=ja-JP#page=76</title>
+<text x="805" y="2426" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">14   MACH 9DS   •   Inline printing and lookup</text>
+<path d="M805,2431 L1191.3587499999999,2431" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-600i%2Bor%2Bds-200i/standalone%2Bmedia/operations/user%2Bguide/user%2Bguide%2Bds-200i%2B_%2Ben.pdf?sc_AL=9&amp;sc_Lang=de-AT#page=95" target="_blank"><title>https://kb.quadient.com/~/media/kb_neopost_com/products/document%2Bsystems/ds-600i%2Bor%2Bds-200i/standalone%2Bmedia/operations/user%2Bguide/user%2Bguide%2Bds-200i%2B_%2Ben.pdf?sc_AL=9&amp;sc_Lang=de-AT#page=95</title>
+<text x="805" y="2465" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">15   DS-200i   •   User guide pp. 91–94</text>
+<path d="M805,2470 L1128.2603125,2470" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<a xlink:href="https://www.thinkbetterbusiness.com/folder-inserter-support-videos/" target="_blank"><title>https://www.thinkbetterbusiness.com/folder-inserter-support-videos/</title>
+<text x="805" y="2504" text-anchor="start" font-size="18" font-weight="700" fill="#155B97">16   DS-95i   •   Envelope table, dealer guide</text>
+<path d="M805,2509 L1180.8175,2509" fill="none" stroke="#92BDDA" stroke-width="1" stroke-dasharray="none"/>
+</a>
+<rect x="0" y="2614" width="1600" height="66" rx="0" fill="#102C42" stroke="none" stroke-width="1"/>
+<text x="52" y="2655" text-anchor="start" font-size="19" font-weight="700" fill="#9DEADA">HEADLOGIX    /    mailObjx</text>
+<text x="1548" y="2655" text-anchor="end" font-size="18" font-weight="700" fill="white">DESIGN COMPARISON    /    NO PHYSICAL TEST SCORES</text>
+</svg>
